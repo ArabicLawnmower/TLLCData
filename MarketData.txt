@@ -413,6 +413,7 @@ Monsters/Monster_quibble
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_sakurra
+Monsters/Monster_banjaw
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile Vortex=2
 Monsters/Monster_synthfly Vortex=1
@@ -421,6 +422,7 @@ Monsters/Monster_plixie
 Monsters/Monster_reebro
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
+Monsters/Monster_blipsqueak
 -
 monster_rares:
 Monsters/Monster_oaktopus_rare
