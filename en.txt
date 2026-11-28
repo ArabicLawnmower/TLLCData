@@ -16,6 +16,13 @@ str_gammifier_confirm=Teleport this monster to <color="green"><islandName></colo
 Structures/Structure_gammifier=Gammifier
 Structures/Structure_gammifier_bio=A structure built by the Gamma Water Island monsters, to make their population grow bigger and to travel through time and space. Thanks to this, you can meet monsters like Tabicrab and send monsters elsewhere, such as Kelpebbul to his realm, the Natural Valley.\n\n\nConcept art by Specks!
 
+#NEW ETHEREALS#
+Monsters/Monster_jeeode_undof=Jeeode
+Monsters/Monster_jeeode_bio=The wise Jeeode is renowned for its ability to see all sides of a situation. Harnessing the Ethereal power of Crystal, it pictures each scenario as sitting in the center of a giant prism, looking at each facet one at a time. Then, it somehow creates a solution that leaves everyone smiling. Because of this refined perspective, Jeeodes are first-rate instrumentalists, never missing a note.
+Monsters/Monster_disharmonizer=DishHarmonizer
+Monsters/Monster_disharmonizer_bio=Another of the Colossal Zarroë's ingenious inventions, the Dish-Harmonizer is made up of the same biological material that gave rise to the Attunement Structure back in the Workshop. First, the Quad-Element Ethereal of the Islet's host Element must be teleported to the target island (a Whaill on Plasma Islet, for example) and be reborn from an attached Egg Cup (a kind of Nursery replacement). The Structure then executes the miraculous process known as Dish-Harmonization, returning the synthesized Quad back into a state of 'Primordial Soup'. The will of Zarroë manifests with a mighty squish until only the originating Meebs are left, and few traces of the input Monster remain. Here's where the genius comes in: the reborn Meebs retain their Elemental Attunements and freely float and bounce in the gloopy matter of the Dish. Finally, the Meebs recombine with other Meebs to form other Ethereals, reuniting Monsters of various stability levels for the first time! There's even a special mechanism that allows the missing Ethereal Element to be conjured from the other four! While it certainly looks appetizing, we ask that you please do not sample the Soup.
+
+
 
 #SETTINGS#
 str_setting_celestial_dates=Celestial Dates
