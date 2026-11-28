@@ -196,6 +196,8 @@ Monsters/Monster_quibble_young=Monsters/Monster_quibble 20
 Monsters/Monster_flootfly_young=Monsters/Monster_flootfly 20
 Monsters/Monster_spunge_young=Monsters/Monster_spunge 20
 ;
-ED 100000 35
+Meteor 99999 32
+;
+ED 111111 35
 Monsters/Monster_jeeode_young=Monsters/Monster_jeeode_undof 18
 ;
