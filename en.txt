@@ -1146,6 +1146,9 @@ str_island_NV_bio=Kelpebbul's realm... come back later for new infos!
 str_island_ED=Ethereal Dreams
 str_island_ED_bio=The Ethereal Gold Island...
 
+str_island_Meteor=Shapeshifting Meteor
+str_island_Meteor_bio=Home land of a creature beyond shapes
+
 str_island_lvl=Lvl <lvl>
 
 str_island_unlock=Unlocked at\n<color=green>Level <lvl>
