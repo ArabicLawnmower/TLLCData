@@ -322,3 +322,7 @@ Monsters/Monster_dipster_7
 ED:
 Monsters/Monster_ghazt_undof
 Monsters/Monster_jeeode_undof
+;
+Meteor:
+Monsters/Monster_ghazt_undof
+Monsters/Monster_handmond_new
