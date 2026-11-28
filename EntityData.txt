@@ -265,7 +265,7 @@ Structures/Structure_breeding_undof coins=500,diamonds=40 0 0
 Structures/Structure_breeding_undof2 coins=500,diamonds=60 0 0
 Structures/Structure_breeding_undof3 coins=500,diamonds=1000 0 0
 
-Structures/Structure_disharmonizer diamonds=99999999,vortex=99999999 4 0
+Structures/Structure_disharmonizer diamonds=0 0 0
 
 Structures/Structure_castle_undof coins=500 0 0
 Structures/Structure_castle_undof1 coins=500 0 0
