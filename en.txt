@@ -17,7 +17,6 @@ Structures/Structure_gammifier=Gammifier
 Structures/Structure_gammifier_bio=A structure built by the Gamma Water Island monsters, to make their population grow bigger and to travel through time and space. Thanks to this, you can meet monsters like Tabicrab and send monsters elsewhere, such as Kelpebbul to his realm, the Natural Valley.\n\n\nConcept art by Specks!
 
 #NEW ETHEREALS#
-
 Monsters/Monster_jeeode_undof=Jeeode
 Monsters/Monster_jeeode_bio=The wise Jeeode is renowned for its ability to see all sides of a situation. Harnessing the Ethereal power of Crystal, it pictures each scenario as sitting in the center of a giant prism, looking at each facet one at a time. Then, it somehow creates a solution that leaves everyone smiling. Because of this refined perspective, Jeeodes are first-rate instrumentalists, never missing a note.
 Monsters/Monster_disharmonizer=DishHarmonizer
@@ -1144,7 +1143,7 @@ str_island_MG_bio=Magestic Island bio
 str_island_NV=Natural Valley
 str_island_NV_bio=Kelpebbul's realm... come back later for new infos!
 
-tr_island_ED=Ethereal Dreams
+str_island_ED=Ethereal Dreams
 str_island_ED_bio=The Ethereal Gold Island...
 
 str_island_lvl=Lvl <lvl>
