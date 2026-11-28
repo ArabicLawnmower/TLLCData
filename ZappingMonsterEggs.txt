@@ -61,6 +61,12 @@ Knurv Organs
 Monsters/Monster_clamble 5
 Monsters/Monster_whimstlop 5
 ;
+Blipsqueak Organs
+Monsters/Monster_handmond_new 2
+Monsters/Monster_theremind 4
+Monsters/Monster_boskus 1
+Monsters/Monster_reebro 1
+;
 Poewk Calamity
 Monsters/Monster_stogg_undof 1
 Monsters/Monster_varrow 1
