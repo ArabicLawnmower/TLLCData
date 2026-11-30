@@ -1696,7 +1696,6 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
-Structures/Structure_castle_undof6
 Structures/Structure_breeding_undof
 -
 deco_paths:
