@@ -2,6 +2,9 @@ MonsterName Cost Elements TimeToBreed FoodNeeded CoinProduction@ProductionRate@M
 
 Monsters/Monster_peashooter diamonds=696969 plant 79200 40 coins=1@28@coins=550 Celestial peashooter,peashooter 11 0
 
+Monsters/Monster_misikiano diamonds=500 misikiano 79200 40 coins=1@28@coins=550 Misikiano misikiano,misikiano 11 0
+
+
 Monsters/Monster_jeeode_undof diamonds=1000 crystal 129600 40 coins=5@120@coins=60 Ethereal jeeode,jeeode 0 0
 
 Monsters/Monster_toejammer coins=400 water 300 5 coins=1@120@coins=60 Natural toejammer,toejammer 0 0
@@ -169,6 +172,7 @@ Monsters/Monster_handmond coins=400 organ 14400 10 coins=1@65@coins=450 Lost han
 Monsters/Monster_handmond_new coins=400 organ 14400 10 coins=1@65@coins=450 Lost handmond,handmond 6 0
 Monsters/Monster_whimstlop diamonds=250 organ 14400 10 coins=2@120@coins=650 Lost whimstlop,whimstlop 8 0
 Monsters/Monster_sakurra diamonds=500 organ 28800 10 coins=3@240@coins=850 Lost sakurra,sakurra 11 0
+Monsters/Monster_rozele diamonds=500 organ 28800 10 coins=3@240@coins=850 Lost rozelay,rozelay 11 0
 Monsters/Monster_whimstlop_meduza coins=400 organ 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 
 
