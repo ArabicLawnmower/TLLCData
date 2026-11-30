@@ -210,7 +210,7 @@ Monsters/Monster_fleechwurm_undof coins=100000 electricity 0 10000000 diamonds=1
 Monsters/Monster_wubbox_undof coins=7500000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wubbox-o 0 3
 Monsters/Monster_wubbox_rare_undof stars=1 electricity 0 10000000 diamonds=2,stars=2,stars=2@43200@diamonds=4,stars=4,stars=2 Supernatural-r ,Wubbox_rare-o 0 3
 
-Monsters/Monster_blipsqueak diamonds=20 electricity 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
+Monsters/Monster_blipsqueak diamonds=20 electricity 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=10,stars=10,stars=10 Supernatural ,Wheezel 0 3
 
 Monsters/Monster_wheezel diamonds=20 electricity 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
 Monsters/Monster_wheezel_rock diamonds=20 electricity 0 1000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,Wheezel 0 3
@@ -456,7 +456,7 @@ Monsters/Monster_gecho diamonds=850 plant@earth@light@poison@fire 32400 16 coins
 Monsters/Monster_bowgart diamonds=350 plant@water@cold 32400 16 coins=7@60@coins=481 Natural bowgart,bowgart 0 0
 Monsters/Monster_krillby_dof diamonds=500 air@earth@cold@fire 0 15 coins=0@120@coins=60 Natural krillby,krillby 0 0
 
-Monsters/Monster_flowerning diamonds=250 plant@special 0 10 coins=5@60@coins=60 Natural flowerning,flowerning 0 0
+Monsters/Monster_flowerning diamonds=250 plant@special 0 10 coins=5@60@coins=600 Natural flowerning,flowerning 0 0
 Monsters/Gobbley diamonds=2 special 0 5 coins=15@120@coins=300 Seasonal gobbley,gobbley 0 0
 
 Monsters/Monster_cybop_young diamonds=100 air@earth 28800 3 coins=1@80@coins=100 Natural cybop,cybop_young 4 0
