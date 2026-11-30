@@ -201,8 +201,8 @@ Monsters/Monster_maulch coins=10000 electricity 0 10000000 diamonds=1,stars=1,st
 
 Monsters/Monster_poewk coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,poewk 0 3
 Monsters/Monster_flowerning coins=10000000 electricity 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,flower 10 0
-Monsters/Monster_flower3 coins=30000000 electricity 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,flower 30 0
-Monsters/Monster_pig coins=60000000 Earth 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=3,stars=3,stars=2 Celestial pig,pig 34 0
+Monsters/Monster_flower3 coins=30000000 electricity 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=4,stars=4,stars=3 Supernatural ,flower 30 0
+Monsters/Monster_pig coins=60000000 Earth 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial pig,pig 34 0
 
 Monsters/Monster_pixolotl coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,pixolotl 0 3
 
