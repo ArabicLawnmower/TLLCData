@@ -594,6 +594,12 @@ Monsters/Monster_whimstlop_meduza_bio=The inner machinations of the Whimstlop ar
 Monsters/Monster_sakurra=Sakurra
 Monsters/Monster_sakurra_bio=Is that a Bowgart? Here? No— it’s the Sakurra! Often confused for a Bowgart, the Sakurra is actually a distant cousin of the Bowgart! Unlike the Bowgart, however, the Sakurra doesn’t produce its own instrument. Instead, it hand-crafts it from the highest quality trees that are able to grow on such a horrendous landscape. You also may notice that the Sakurra's flowers have grown over time, and they prefer to wear it as hat!
 
+Monsters/Monster_rozele=Rozele
+Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different monster, but even if so, it forges its own path, recycling to create new interesting percussion instruments. It also seems these world-friendly beats have attracted a special friend along! These little birds share little in common with monsters, even choosing to go by a specific name, Percival. Creating a nest in a Rozele’s blossom in a jiffy, the new life-long companion tweets along to the beat, bringing flutters of hope to all who hear them, and to the Rozele, who ends up truly content with their choices in life.
+
+Monsters/Monster_misikiano=Misikiano
+Monsters/Monster_misikiano_bio=Misikiano bio
+
 Monsters/Monster_mammott_meduza=<ref>Monsters/Monster_mammott
 Monsters/Monster_mammott_meduza_bio=Mammott bio
 
