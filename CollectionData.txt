@@ -64,6 +64,7 @@ Monsters/Monster_flowerning
 Monsters/Monster_peashooter
 Monsters/Monster_flower3
 Monsters/Monster_pig
+Monsters/Monster_misikiano
 
 Monsters/Monster_hornacle
 Monsters/Monster_loodvigg
@@ -130,6 +131,7 @@ Monsters/Monster_denchuhs
 Monsters/Monster_boskus
 Monsters/Monster_cybop
 Monsters/Monster_quibble
+Monsters/Monster_rozele
 Monsters/Monster_clamble
 Monsters/Monster_sakurra
 Monsters/Monster_banjaw
