@@ -233,6 +233,9 @@ Decoration/Childhoodtree_bio=Childhood Tree bio\n\nby emerson_79610
 Decoration/Junkytent=Junky Tent
 Decoration/Junkytent_bio=Junky Tent bio\n\nby Henry
 
+Decoration/Hellspawn=All Star Hellspawn
+Decoration/Hellspawn_bio=my man, blame Ahmed (10 billion nukes)
+
 Decoration/Decoration_gbluff=Gingerbread Bluff
 Decoration/Decoration_gbluff_bio=Modeled after the scrumptious seasonal coverings that adorn the Cold Colossal's icy horns, this edible edifice boasts stockings filled to the brim with surprises.
 
