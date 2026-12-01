@@ -204,8 +204,8 @@ Monsters/Knott_special_rare diamonds=2000 knottshurr 0 10000000 diamonds=5,stars
 Monsters/Monster_maulch coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,maulch 0 3
 
 Monsters/Monster_poewk coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,poewk 0 3
-Monsters/Monster_flowerning coins=10000000 electricity 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,flower 10 0
-Monsters/Monster_flower3 coins=30000000 electricity 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=4,stars=4,stars=3 Supernatural ,flower 30 0
+Monsters/Monster_flowerning diamonds=250 flower 0 10 coins=5@60@coins=600 Natural flowerning,flowerning 10 0
+Monsters/Monster_flower3 coins=30000000 flower@flower 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=4,stars=4,stars=3 Supernatural flower3,flower3 30 0
 Monsters/Monster_pig coins=60000000 Earth 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial pig,pig 34 0
 
 Monsters/Monster_pixolotl coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,pixolotl 0 3
@@ -466,7 +466,7 @@ Monsters/Monster_gecho diamonds=850 plant@earth@light@poison@fire 32400 16 coins
 Monsters/Monster_bowgart diamonds=350 plant@water@cold 32400 16 coins=7@60@coins=481 Natural bowgart,bowgart 0 0
 Monsters/Monster_krillby_dof diamonds=500 air@earth@cold@fire 0 15 coins=0@120@coins=60 Natural krillby,krillby 0 0
 
-Monsters/Monster_flowerning diamonds=250 plant@special 0 10 coins=5@60@coins=600 Natural flowerning,flowerning 0 0
+
 Monsters/Gobbley diamonds=2 special 0 5 coins=15@120@coins=300 Seasonal gobbley,gobbley 0 0
 
 Monsters/Monster_cybop_young diamonds=100 air@earth 28800 3 coins=1@80@coins=100 Natural cybop,cybop_young 4 0
