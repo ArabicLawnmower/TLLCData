@@ -4,7 +4,7 @@ Monsters/Monster_peashooter diamonds=696969 april-plant 79200 40 coins=1@28@coin
 Monsters/Monster_pig coins=60000000 april-pig 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial-a pig,pig 34 0
 Monsters/Monster_crewmate diamonds=152018 april-sus 79200 40 coins=1@28@coins=550 Celestial-a crewmate,crewmate 11 0
 
-Monsters/Monster_misikiano diamonds=500 misikiano 79200 40 coins=1@28@coins=550 Misikiano misikiano,misikiano 11 0
+Monsters/Monster_misikiano diamonds=500 misikiano 111111 40 coins=1@28@coins=550 Misikiano misikiano,misikiano 11 0
 
 
 Monsters/Monster_jeeode_undof diamonds=1000 crystal 129600 40 coins=5@120@coins=60 Ethereal jeeode,jeeode 0 0
