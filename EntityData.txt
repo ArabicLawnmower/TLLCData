@@ -1,8 +1,8 @@
 MonsterName Cost Elements TimeToBreed FoodNeeded CoinProduction@ProductionRate@MaxCoins Class EggSprite,IconSprite LevelRequirement Limit
 
-Monsters/Monster_peashooter diamonds=696969 april-plant 79200 40 coins=1@28@coins=550 Celestial peashooter,peashooter 11 0
-Monsters/Monster_pig coins=60000000 april-pig 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial pig,pig 34 0
-Monsters/Monster_crewmate diamonds=152018 april-sus 79200 40 coins=1@28@coins=550 Celestial crewmate,crewmate 11 0
+Monsters/Monster_peashooter diamonds=696969 april-plant 79200 40 coins=1@28@coins=550 Celestial-a peashooter,peashooter 11 0
+Monsters/Monster_pig coins=60000000 april-pig 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial-a pig,pig 34 0
+Monsters/Monster_crewmate diamonds=152018 april-sus 79200 40 coins=1@28@coins=550 Celestial-a crewmate,crewmate 11 0
 
 Monsters/Monster_misikiano diamonds=500 misikiano 79200 40 coins=1@28@coins=550 Misikiano misikiano,misikiano 11 0
 
