@@ -147,7 +147,5 @@ Monsters/Monster_ghazt_undof=Monsters/Monster_sprinklate+Monsters/Monster_thrumb
 ;
 Meteor:
 Monsters/Monster_ghazt_undof 85
-Monsters/Monster_handmond 85
 Monsters/Monster_handmond_new 85
-Monsters/Monster_neurochord=Monsters/Monster_ghazt_undof+Monsters/Monster_handmond 40
 Monsters/Monster_neurochord=Monsters/Monster_ghazt_undof+Monsters/Monster_handmond_new 40
