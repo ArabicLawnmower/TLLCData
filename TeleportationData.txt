@@ -195,9 +195,20 @@ Monsters/Monster_potbelly_young=Monsters/Monster_potbelly 20
 Monsters/Monster_quibble_young=Monsters/Monster_quibble 20
 Monsters/Monster_flootfly_young=Monsters/Monster_flootfly 20
 Monsters/Monster_spunge_young=Monsters/Monster_spunge 20
+Monsters/Monster_keytrus 20
+Monsters/Monster_dipster_1 20
+Monsters/Monster_dipster_2 20
+Monsters/Monster_dipster_3 20
+Monsters/Monster_dipster_4 20
+Monsters/Monster_dipster_5 20
+Monsters/Monster_dipster_6 20
+Monsters/Monster_dipster_7 20
 ;
 Meteor 99999 32
+Monsters/Monster_ghazt_undof 15
+Monsters/Monster_handmond_new 15
 ;
 ED 111111 35
+Monsters/Monster_ghazt_undof 18
 Monsters/Monster_jeeode_young=Monsters/Monster_jeeode_undof 18
 ;
