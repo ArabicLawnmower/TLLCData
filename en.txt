@@ -198,6 +198,8 @@ Monsters/Monster_peashooter=Peashooter
 Monsters/Monster_peashooter_bio=How can a single plant grow and shoot so\nmany peas so quickly? Peashooter says,\n"Hard work, commitment, and a healthy,\nwell-balanced breakfast of sunlight and\nhigh-fiber carbon dioxide make it all\npossible."\nThere also has been a rumor of one single and silly Peashooter\n travelling to the future and starting a beautiful relationship with one of the Gamma monsters...\n I wonder who that is?
 Monsters/Monster_pig=Pig
 Monsters/Monster_pig_bio=Don't let its innocent-looking snout fool you!\nThis mischievous monster has a knack for causing chaos wherever it goes. Known for its obsession with building strange contraptions and collecting shiny objects, Pig spends its days plotting elaborate schemes.\nDespite its questionable engineering skills, it never gives up on a project! \nome say its strange grunts are actually attempts at singing... though nobody has managed to understand the melody yet.
+Monsters/Monster_crewmate=Crewmate
+Monsters/Monster_crewmate_bio=Crewmate Bio
 
 Decoration/Decoration_sign_air=Air Sign
 Decoration/Decoration_sign_candy=Candy Sign
