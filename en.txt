@@ -199,7 +199,7 @@ Monsters/Monster_peashooter_bio=How can a single plant grow and shoot so\nmany p
 Monsters/Monster_pig=Pig
 Monsters/Monster_pig_bio=Don't let its innocent-looking snout fool you!\nThis mischievous monster has a knack for causing chaos wherever it goes. Known for its obsession with building strange contraptions and collecting shiny objects, Pig spends its days plotting elaborate schemes.\nDespite its questionable engineering skills, it never gives up on a project! \nome say its strange grunts are actually attempts at singing... though nobody has managed to understand the melody yet.
 Monsters/Monster_crewmate=Crewmate
-Monsters/Monster_crewmate_bio=Crewmate Bio
+Monsters/Monster_crewmate_bio=From somewhere far beyond the Monster World, this mysterious little astronaut has landed among us! Though it doesn't seem to have a mouth, the Crewmate has installed upon it's visor some neon lights to make colorful spectacles for the other younger monsters. It spends most of its time wandering around, occasionally stopping to inspect suspicious-looking objects. Nobody knows exactly what it's looking for…
 
 Decoration/Decoration_sign_air=Air Sign
 Decoration/Decoration_sign_candy=Candy Sign
@@ -1219,6 +1219,7 @@ str_stars_shadow=Shadowed Glare (Loodvigg)
 str_stars_plasma=Plasmic Ooze (Plixie)
 str_stars_april_Pvz=Pea Pod Protocol (Peashooter)
 str_stars_april_Piggies=Hogwash Hypothesis (Pig)
+str_stars_april_Sus=The Scarlet Drifter (Crewmate)
 
 str_class_Natural=Natural
 str_class_Natural-r=Natural(rare)
