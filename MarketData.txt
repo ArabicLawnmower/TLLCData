@@ -1674,6 +1674,7 @@ Meteor
 monsters:
 Monsters/Monster_handmond_new
 Monsters/Monster_ghazt_undof
+Monsters/Monster_neurochord
 -
 decorations:
 Decoration/Decoration_test
