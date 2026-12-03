@@ -1,6 +1,8 @@
 MonsterName Cost Elements TimeToBreed FoodNeeded CoinProduction@ProductionRate@MaxCoins Class EggSprite,IconSprite LevelRequirement Limit
 
-Monsters/Monster_peashooter diamonds=696969 plant 79200 40 coins=1@28@coins=550 Celestial peashooter,peashooter 11 0
+Monsters/Monster_peashooter diamonds=696969 april-plant 79200 40 coins=1@28@coins=550 Celestial peashooter,peashooter 11 0
+Monsters/Monster_pig coins=60000000 april-pig 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial pig,pig 34 0
+Monsters/Monster_crewmate diamonds=152018 april-sus 79200 40 coins=1@28@coins=550 Celestial crewmate,crewmate 11 0
 
 Monsters/Monster_misikiano diamonds=500 misikiano 79200 40 coins=1@28@coins=550 Misikiano misikiano,misikiano 11 0
 
@@ -206,7 +208,6 @@ Monsters/Monster_maulch coins=10000 electricity 0 10000000 diamonds=1,stars=1,st
 Monsters/Monster_poewk coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,poewk 0 3
 Monsters/Monster_flowerning diamonds=250 flower 0 10 coins=5@60@coins=600 Natural flowerning,flowerning 10 0
 Monsters/Monster_flower3 coins=30000000 flower@flower 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=4,stars=4,stars=3 Supernatural flower3,flower3 30 0
-Monsters/Monster_pig coins=60000000 Earth 0 50 diamonds=2,stars=2,stars=2@43200@diamonds=6,stars=6,stars=5 Celestial pig,pig 34 0
 
 Monsters/Monster_pixolotl coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,pixolotl 0 3
 
