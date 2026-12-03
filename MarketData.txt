@@ -208,6 +208,7 @@ Monsters/Monster_psychic
 Monsters/Monster_faerie
 Monsters/Monster_peashooter
 Monsters/Monster_pig
+Monsters/Monster_crewmate
 -
 decorations:
 Decoration/Decoration_test
