@@ -79,7 +79,7 @@ Monsters/Monster_punkleton_young=Monsters/Monster_reedling_young+Monsters/Monste
 Monsters/Monster_yool_young=Monsters/Monster_frondley_young+Monsters/Monster_osstax_young 4
 Monsters/Monster_jeeode_young=Monsters/Monster_knucklehead_young+Monsters/Monster_spunge_young 4
 Monsters/Monster_schmoochle_young=Monsters/Monster_ziggurab_young+Monsters/Monster_cybop_young 4
-Monsters/Monster_misikiano=Monsters/Monster_Monster_gloptic_young+Monsters/Monster_mammott_young 19
+Monsters/Monster_misikiano=Monsters/Monster_gloptic_young+Monsters/Monster_mammott_young 19
 
 ;
 Organs:
