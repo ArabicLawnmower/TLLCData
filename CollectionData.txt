@@ -61,9 +61,10 @@ Monsters/Monster_brump_young
 Monsters/Monster_jeeode_young
 Monsters/Monster_wibbler_young
 Monsters/Monster_flowerning
-Monsters/Monster_peashooter
 Monsters/Monster_flower3
+Monsters/Monster_peashooter
 Monsters/Monster_pig
+Monsters/Monster_crewmate
 Monsters/Monster_misikiano
 
 Monsters/Monster_hornacle
@@ -330,3 +331,4 @@ Monsters/Monster_jeeode_undof
 Meteor:
 Monsters/Monster_ghazt_undof
 Monsters/Monster_handmond_new
+Monsters/Monster_neurochord
