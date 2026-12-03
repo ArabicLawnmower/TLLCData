@@ -48,3 +48,4 @@ ITM_flingdrink=99999999;coins=0
 ITM_applejuice=99999999;coins=0
 ITM_bloodcandy=99999999;coins=0
 foodB=99999999;coins=0
+Monsters/Monster_potbelly_young=1;diamonds=99999999
