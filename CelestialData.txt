@@ -9,4 +9,4 @@
 9 shadow@Monsters/Monster_loodvigg;bone@Monsters/Monster_bone;april_Piggies@Monsters/Monster_pig
 10 earth@Monsters/Monster_torrt;bone@Monsters/Monster_bone
 11 plasma@Monsters/Monster_plixie;psychic@Monsters/Monster_psychic;april_Pvz@Monsters/Monster_peashooter
-12 air@Monsters/Monster_attmoz;faerie@Monsters/Monster_faerie;april_Piggies@Monsters/Monster_pig
+12 air@Monsters/Monster_attmoz;faerie@Monsters/Monster_faerie;april_Piggies@Monsters/Monster_pig;april_Sus@Monsters/Monster_crewmate
