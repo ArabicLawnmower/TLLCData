@@ -1759,3 +1759,7 @@ Decoration/Decoration_sign_psychic
 Decoration/Decoration_sign_special
 Decoration/Decoration_sign_supercelestial
 Decoration/Decoration_sign_water
+;
+WingTree
+monsters:
+Decorations/Decoration_spam
