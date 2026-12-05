@@ -1762,4 +1762,4 @@ Decoration/Decoration_sign_water
 ;
 WingTree
 monsters:
-Decorations/Decoration_spam
+Decoration/Decoration_spam
