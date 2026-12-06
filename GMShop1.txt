@@ -2,6 +2,7 @@ GM
 monsters:
 Monsters/Monster_olga
 Monsters/Monster_potbellyGM
+Monsters/Monster_quibbleGM
 Monsters/Monster_kryst
 Monsters/Monster_cybopGM
 Monsters/Monster_shrubbGM
