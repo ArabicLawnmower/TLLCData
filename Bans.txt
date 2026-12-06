@@ -2,4 +2,4 @@
 # player:<RZID>   bans the player ID (the game then permanently bans that device)
 # device:<HWID>   bans a device directly (the HWID is shown on the ban screen)  (tank you wikipedia for these infos)
 
-
+player:GXGNGWHOLEJGNWOVFNERMUWG
