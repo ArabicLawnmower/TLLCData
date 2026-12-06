@@ -1,4 +1,4 @@
-TLLPSX26
+IHATEYOU
 
 monster_knife_rare entity Monsters/Monster_knife_rare
 
