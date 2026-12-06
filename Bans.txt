@@ -3,3 +3,6 @@
 # device:<HWID>   bans a device directly (the HWID is shown on the ban screen)  (tank you wikipedia for these infos)
 
 player:GXGNGWHOLEJGNWOVFNERMUWG
+player: GXGNGWHOLEJGNWOVFNERMUWG
+device:GXGNGWHOLEJGNWOVFNERMUWG
+device: GXGNGWHOLEJGNWOVFNERMUWG
