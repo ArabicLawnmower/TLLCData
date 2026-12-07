@@ -4,3 +4,4 @@
 # to unban, unban:<Device ID>
 
 player:GXGNGWHOLEJGNWOVFNERMUWG
+player: GXGNGWHOLEJGNWOVFNERMUWG
