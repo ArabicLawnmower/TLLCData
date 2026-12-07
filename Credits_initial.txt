@@ -1,7 +1,9 @@
 <Title>str_credits_main
-ThePixelMoon - lead programmer (pussy)
+ThePixelMoon - TLLPS Owner
 Silly Peashooter - artist,composer,animator & developer
 Specks - Concept artist
+DanUda - Island artist
+
 
 And of course,
 Raw Zebra and his team
