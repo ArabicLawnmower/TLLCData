@@ -3,4 +3,4 @@
 # device:<HWID>   bans a device directly (the HWID is shown on the ban screen)  (tank you wikipedia for these infos)
 # to unban, unban:<Device ID>
 
-unban:187a96647a15d51
+unban:187a96647fa15d51
