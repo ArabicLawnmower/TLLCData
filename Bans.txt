@@ -3,3 +3,5 @@
 # device:<HWID>   bans a device directly (the HWID is shown on the ban screen)  (tank you wikipedia for these infos)
 # to unban, unban:<Device ID>
 
+player:GXGNGWHOLEJGNWOVFNERMUWG
+player: GXGNGWHOLEJGNWOVFNERMUWG
