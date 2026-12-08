@@ -452,6 +452,7 @@ Decoration/Obstacle_placable_Knott_10 diamonds=10 xpWhenPlaced:100 0 0
 
 
 Decoration/Dog food=2000 xpWhenPlaced:100 20 0
+Decoration/Peter food=10000 xpWhenPlaced:2000 20 0
 
 
 Monsters/Monster_mammott_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
