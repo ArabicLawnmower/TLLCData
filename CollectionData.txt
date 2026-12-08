@@ -138,6 +138,7 @@ Monsters/Monster_sakurra
 Monsters/Monster_banjaw
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile
+Monsters/Monster_maxillaphone
 Monsters/Monster_gloptic
 Monsters/Monster_synthfly
 Monsters/Monster_schmoochle
