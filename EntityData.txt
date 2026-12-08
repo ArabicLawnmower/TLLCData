@@ -128,9 +128,9 @@ Monsters/Monster_shellbeat_young diamonds=1000 plant@air@water@earth 100800 10 c
 Monsters/Monster_krillby_young diamonds=500 air@earth@cold@fire 0 15 coins=0@120@coins=60 Natural krillby,krillby_young 0 0
 
 
-Monsters/Monster_punkleton_young diamonds=1000 punkleton 43200 25 coins=1@28@coins=400 Seasonal punkleton,punkleton_young 10 0
+Monsters/Monster_punkleton_young diamonds=1000 S0 43200 25 coins=1@28@coins=400 Seasonal punkleton,punkleton_young 10 0
 Monsters/Monster_schmoochle_young diamonds=1000 S2 43200 25 coins=1@28@coins=400 Seasonal schmoochle,schmoochle_young 10 0
-Monsters/Monster_yool_young diamonds=1000 yool 43200 25 coins=1@28@coins=400 Seasonal yool,yool_young 10 0
+Monsters/Monster_yool_young diamonds=1000 S1 43200 25 coins=1@28@coins=400 Seasonal yool,yool_young 10 0
 Monsters/Monster_jeeode_young diamonds=1000 jeeode 43200 25 coins=1@28@coins=400 Ethereal jeeode,jeeode_young 10 0
 Monsters/Monster_brump_young diamonds=2500 electricity 43200 25 coins=1@28@coins=400 Supernatural brump,brump_young 10 0
 Monsters/Monster_wibbler_young diamonds=10000 electricity 43200 25 diamonds=2@7000@diamonds=4 Supernatural wubbox,wubbox 10 0
@@ -188,8 +188,8 @@ Monsters/Monster_theremind_meduza coins=400 psychic 14400 10 coins=1@120@coins=9
 Monsters/Monster_handmond coins=400 organ 14400 10 coins=1@65@coins=450 Lost handmond,handmond 6 0
 Monsters/Monster_handmond_new coins=400 organ 14400 10 coins=1@65@coins=450 Lost handmond,handmond 6 0
 Monsters/Monster_whimstlop diamonds=250 organ 14400 10 coins=2@120@coins=650 Lost whimstlop,whimstlop 8 0
-Monsters/Monster_sakurra diamonds=500 organ 28800 10 coins=3@240@coins=850 Lost sakurra,sakurra 11 0
-Monsters/Monster_rozele diamonds=500 organ 28800 10 coins=3@240@coins=850 Lost rozelay,rozelay 11 0
+Monsters/Monster_sakurra diamonds=500 cold@fire@organ 28800 10 coins=3@240@coins=850 Lost sakurra,sakurra 11 0
+Monsters/Monster_rozele diamonds=500 S2@organ 28800 10 coins=3@240@coins=850 Lost rozelay,rozelay 11 0
 Monsters/Monster_whimstlop_meduza coins=400 organ 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 
 
@@ -223,7 +223,7 @@ Monsters/Monster_maulch coins=10000 electricity 0 10000000 diamonds=1,stars=1,st
 
 Monsters/Monster_poewk coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,poewk 0 3
 Monsters/Monster_flowerning diamonds=250 flower 0 10 coins=5@60@coins=600 Natural flowerning,flowerning 10 0
-Monsters/Monster_flower3 coins=30000000 flower@flower 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=4,stars=4,stars=3 Supernatural flower3,flower3 30 0
+Monsters/Monster_flower3 coins=30000000 flower@flower@flower 0 15 diamonds=1,stars=1,stars=1@43200@diamonds=4,stars=4,stars=3 Supernatural flower3,flower3 30 0
 
 Monsters/Monster_pixolotl coins=10000 electricity 0 10000000 diamonds=1,stars=1,stars=1@43200@diamonds=2,stars=2,stars=1 Supernatural ,pixolotl 0 3
 
@@ -520,8 +520,8 @@ Monsters/Monster_koodahcane_rare diamonds=350 water-o@candy 32400 16 coins=7@60@
 Monsters/Monster_claramel_rare diamonds=450 candy@water-o@fire-o 57600 5 coins=11@60@coins=7320 Lost claramel_rare,claramel_rare 0 0
 Monsters/Monster_dandidoo_rare diamonds=120 air@plant 28800 15 coins=1@80@coins=90 Natural dandidoo_rare,dandidoo_rare 4 0
 
-Monsters/Monster_cranile diamonds=140 water@fire@bone 28800 15 coins=1@80@coins=90 Magical banjaw,banjaw 4 0
-Monsters/Monster_banjaw diamonds=230 cold@bone 28800 15 coins=1@80@coins=90 Magical cranile,cranile 4 0
+Monsters/Monster_cranile diamonds=140 cold@bone 28800 15 coins=1@80@coins=90 Magical banjaw,banjaw 4 0
+Monsters/Monster_banjaw diamonds=230 water@fire@bone 28800 15 coins=1@80@coins=90 Magical cranile,cranile 4 0
 Monsters/Monster_synthfly diamonds=300 organ@plant@water@fire@psychic 14400 10 coins=1@120@coins=90 Lost synthfly,synthfly 6 0
 
 Monsters/Monster_banno_new diamonds=100 air@water@faerie 46800 30 coins=1@72@coins=260 Magical banno,banno 6 0
