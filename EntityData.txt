@@ -190,7 +190,8 @@ Monsters/Monster_handmond_new coins=400 organ 14400 10 coins=1@65@coins=450 Lost
 Monsters/Monster_whimstlop diamonds=250 organ 14400 10 coins=2@120@coins=650 Lost whimstlop,whimstlop 8 0
 Monsters/Monster_sakurra diamonds=500 cold@fire@organ 28800 10 coins=3@240@coins=850 Lost sakurra,sakurra 11 0
 Monsters/Monster_rozele diamonds=500 S2@organ 28800 10 coins=3@240@coins=850 Lost rozelay,rozelay 11 0
-Monsters/Monster_whimstlop_meduza coins=400 organ 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
+Monsters/Monster_maxillaphone diamonds=750 S2@organ 28800 10 coins=3@240@coins=850 Lost maxillaphone,maxillaphone 11 0
+Monsters/Monster_whimstlop_meduza coins=400 water@bone@organ 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 
 
 Monsters/Knott_1 diamonds=2000 knottshurr 0 10000000 diamonds=2,stars=10@43200@diamonds=2,stars=10 Lost ,Knott_1 0 0
