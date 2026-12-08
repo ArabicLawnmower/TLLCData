@@ -606,6 +606,7 @@ Monsters/Monster_mammott_meduza
 Monsters/Monster_noggin_meduza
 Monsters/Monster_theremind_meduza
 Monsters/Monster_maw_meduza
+Monsters/Monster_shrubb
 Monsters/Monster_knucklehead_meduza
 Monsters/Monster_sox_meduza
 Monsters/Monster_pummel_meduza
