@@ -624,6 +624,9 @@ Monsters/Monster_sakurra_bio=Is that a Bowgart? Here? No— it’s the Sakurra! 
 Monsters/Monster_rozele=Rozele
 Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different monster, but even if so, it forges its own path, recycling to create new interesting percussion instruments. It also seems these world-friendly beats have attracted a special friend along! These little birds share little in common with monsters, even choosing to go by a specific name, Percival. Creating a nest in a Rozele’s blossom in a jiffy, the new life-long companion tweets along to the beat, bringing flutters of hope to all who hear them, and to the Rozele, who ends up truly content with their choices in life.
 
+Monsters/Monster_maxillaphone=Maxillaphone
+Monsters/Monster_maxillaphone_bio=What... is that? A screw, a peanut looking creature- what’s next, it plays all sorts of bells and xylophones? Well yes. Maxillaphones are a symbiotic relationship between 2 different creatures, one with nowhere to stay and play its music, the other with an empty place deep inside, though how such a tragedy occurred is unknown. Either way, through their deep kinship they have all but merged into one, and they play happily together no matter what! The little one even installed some screws to keep its buddy’s hinge working smoothly!
+
 Monsters/Monster_misikiano=Misikiano
 Monsters/Monster_misikiano_bio=Misikiano bio
 
@@ -1027,6 +1030,9 @@ Decoration/Obstacle_placable_Knott_10_bio=Azu help idk what to write!
 
 Decoration/Dog=Dog
 Decoration/Dog_bio=Ah, the Dog. A beautiful little creature that has been adopted by the monsterkind... They call it "time traveller". This peculiar being once could call the Gamma Water Island it's home, but given how harsh that ambient is, it had to move away. Luckily, Dog did not get lost- Handmond and Sakurra found it and took it to sing with them in the Terra Of Organs. Who knows where else this little troublemaker will go? Dog goD.
+
+Decoration/Peter=Peter
+Decoration/Peter_bio=Peter Griffin, man from the human world... he found his way into the monster world, after messing around with the president. He's found a Family in terra of organs... even though he's just a Guy.
 
 str_breeding=You've bred:\n<color="green">ENTITY_NAME</color>\n What would you like to do with it?
 str_lvl=Lvl:
