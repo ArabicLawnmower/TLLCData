@@ -75,6 +75,10 @@ Monsters/Monster_knucklehead_young=Young Knucklehead
 Monsters/Monster_knucklehead_young_bio=For a species known for their high motor function, one would perhaps be surprised to learn that Knuckleheads don’t start out with such skill! In truth, Knucklehead pebblings are more accustomed to sculpting nondescript globs with clay and playing with dolls than creating such delicately sculpted figures and props. Immature as they are, young Knuckleheads will often frustrate themselves with the finer details, and it is said that few have lived to tell the tale of the following temper tantrums…
 Monsters/Monster_osstax_young=Young Osstax
 Monsters/Monster_osstax_young_bio=It’s well-known that Osstax begins their lives as a few individuals who join together later in their life. This normally takes many, many years, as they need to fit together perfectly to become a full Osstax, but for the few individuals that find their perfect match early on, you get a scene like this one! Osstak Pebblets, despite being generally sedentary, can come up with all sorts of plans for all sorts of trouble. They’re easily able to plot with the other members of their stak, and use this extra doubled brainpower to be doubly unpredictable. You know what they say, two heads are always better than one!
+Monsters/Monster_shrubb_young=Young Shrubb
+Monsters/Monster_shrubb_young_bio=Shrubb seedlings babble and drool, constantly experimenting with novel vocal sound effects. They possess innate musicality and rhythm control from the moment they hatch. While young, Shrubbs remain firmly planted in pot-like capsules, the knotted, bark-like texture of which hinting at a long-leggedy stature.
+Monsters/Monster_boskus_young=Young Boskus
+Monsters/Monster_boskus_young_bio=Lip balm is a fundamental requirement for the rearing of any juvenile Boskus. Finger sucking and nail biting must be monitored heedfully. Caregivers will find themselves led on a merry chase as the nimble-kneed Boskus climbs anything and everything.
 
 #BABY TRIPLES#
 Monsters/Monster_spunge_young=Young Spunge
@@ -88,21 +92,107 @@ Monsters/Monster_bridgit_young_bio=Young Bridg'its love bows, tiaras and anythin
 Monsters/Monster_frondley_young=Young Frondley
 Monsters/Monster_frondley_young_bio=Little as they are, Young Frondleys love to sunbathe with surrounding palm trees, lifting their strands of hair up as they do it. Research shows they do this in order to absorb more sun rays and enhance hair development, seeing as their locks havent quite reached eye level yet. Rarely, a fellow monster will mistake them for a real palm tree, and give them a good shake to see what falls out. Frondleys don't mind this, however. They're too zen to even get mad.
 Monsters/Monster_trox_young=Young T-Rox
-Monsters/Monster_trox_young_bio=Young T-Rox bio
+Monsters/Monster_trox_young_bio=T-Rox pups are always stomping their feet, but it is never in a demanding way. They can become little craggy-pants at times - having shovels for feet can be annoying, making it difficult to wear fashionable footwear, for example - but they quickly return to their genial selves in no time. T-Rox pups enjoy digging themselves into holes, and belly rubs.
+Monsters/Monster_clamble_young=Young Clamble
+Monsters/Monster_clamble_young_bio=This tender sprout makes a surprisingly loud clangor! Good thing it has no ears to speak of or it would be constantly be giving itself headaches. Fortunately for seedling Clamble - and indeed, its adult counterparts - ears are not necessary when one feels the groove right down to one's roots. They would have long luxurious eyelashes if not for the fact they keep getting them caught between their plates. Ouch.
 
 #BABY QUADS#
 Monsters/Monster_gloptic_young=Young Gloptic
 Monsters/Monster_gloptic_young_bio=Gloptic puddlings are notoriously slippery, with their specialized mucus having been spread across almost all of their body via tumbles spurred on by juvenile clumsiness. Gloptics, being a lineage adapted to far lower gravity, take a long time to get used to mobilization after all! As a result, one may think their large, exposed eyeball would be the first subject of harm, but that's not the case! Gloptic puddlings actually posess a far thicker coating around their eyeballs, like a secondary lens that is shed as they get older. However, this lens, which often gets covered by slime itself, often merely clouds the gloptic's vision further, causing yet more slips and stumbles... It's best to use padding when crafting the ideal habitat for a young Gloptic.
 Monsters/Monster_ziggurab_young=Young Ziggurab
-Monsters/Monster_ziggurab_young_bio=Young Ziggurab Bio
+Monsters/Monster_ziggurab_young_bio=The Ziggurab's stone shell evolved to protect its sweet, squashy insides. Telescoping shut when startled or sleeping; this creature is as tough as a fortress.	
 Monsters/Monster_shellbeat_young=Young Shellbeat
-Monsters/Monster_shellbeat_young_bio=Young Shellbeat Bio
+Monsters/Monster_shellbeat_young_bio=Shellbeat youngsters are deceptively shy, for they can be quite mischievous! Sleeping monsters beware - that innocent-looking conch nearby might be a Shellbeat ready to burst out and play a wicked drum solo. Guaranteed to work better than any alarm!
 Monsters/Monster_deedge_young=Young Deedge
-Monsters/Monster_deedge_young_bio=Young Deedge Bio
+Monsters/Monster_deedge_young_bio=Upon hatching, a Deedge cub is already endowed with impeccable balancing levels, a masterful scratch technique, and a deck that is totally lit. Its mashups and re-rubs are particularly imaginative and bold. Deedge's approachability when taking requests make this superior spin master one popular tyke.
+Monsters/Monster_krillby_young=Young Krillby
+Monsters/Monster_krillby_young_bio=Wings and fins and feathers and one giant tooth: that's a lot of bells and whistles packed into such a little tyke! Okay, while it sports no bells per se, the larval Krillby is basically a whistle. By taking air in and forcing it through channeled ducts in its interior thorax, it produces a sound that is pure and sweet and, yes - clear as a bell.
+
+#BABY QUINTS#
+Monsters/Monster_drummidary_young=Young Drummidary
+Monsters/Monster_drummidary_young_bio=It’s obvious from the moment it hatches - sporting its very own training wheels, no less - that the Drummidary is going places: probably not to drag races, mind you, but going places. For one so young, this little drummer has a weighty responsibility, for its thrumming motivates the musical troupe. Its wee bitty front claws are less pinchy than they are soft and spongy, as it grasps its pals’ toesies when they pass by and give them an affectionate squeeze.
 
 #BABY SEASONALS#
 Monsters/Monster_punkleton_young=Young Punkleton
 Monsters/Monster_punkleton_young_bio=Boo! Young Punkletons are said to have emerged from the pumpkins that litter the Floating City, enchanted by the harvest moon. The gourdly ghouls love to creep up behind fellow monsterlings, before surprising them- with loads of tasty treats!
+Monsters/Monster_yool_young=Young Yool
+Monsters/Monster_yool_young_bio=As the snow lay round about (deep and crisp and even) one wintry night long ago, a group of Monsters gathered around to construct the first coldman (snowman, for you human world types). They laughed and made merry, and rejoiced in the warmth of each other's company during this hibernal pastime. That wasn't the only thing that was warm, though - the frenzy and frolicking of the Monsters at play (especially the Fire Monsters) began to melt the coldman! To their utter surprise, as the powdery snow fell away, a young Monster carrying a handmade jingle stick emerged. At first sight of the Seasonal, the Monsters felt a surge of holiday cheer and goodwill towards Monsters. Thus was the Yool born, forever after celebrated as the keeper of joy to the Monster World, and enthusiastic participant in the Continent song.
+Monsters/Monster_schmoochle_young=Young Schmoochle
+Monsters/Monster_schmoochle_young_bio=If music be the food of love, play on! The story of how Schmoochle came to be is awfully romantic: two Monsters, nicknamed Val and Tines, would send each other messages expressing their profound adoration for each other. Each message would be transcribed in ink on a brightly-colored feather, and dispatched on a gentle breeze that would carry it to its recipient. Just like love, the wind can be fickle, and some love letters wouldn't always reach their destination. Over time, enough of these feathers clumped together in one spot that they achieved spontaneous life! The spirits of Val 'n' Tines resound infinitely in this charming Seasonal Monsterling, and remind us that love conquers all!
+
+#BABY WUBLINS#
+Monsters/Monster_brump_young=Young Brump
+Monsters/Monster_brump_young_bio=Young Brump Bio
+
+#BABY ETHEREALS#
+Monsters/Monster_jeeode_young=Young Jeeode
+Monsters/Monster_jeeode_young_bio=Young Jeeode Bio
+
+#BABY MYTHICALS#
+Monsters/Monster_hyehehe_young=Young Hyehehe
+Monsters/Monster_hyehehe_young_bio=A Hyehehe cub uses its adorably large eyes to charm the unsuspecting victims of its pranks. While you gaze into its precious peepers, it might just be reaching behind you to tape a sign to your back, or signalling to Hoola, who reveres this Mythical as its 'mischief mentor.' The floppy ears, neck frill and tippy toes of this scamp sport deceptively soundless bells, which only further disorient the targets of its jests. Curiously, the Hyehehe only has a small amount of plush fabric to contain itself, which quickly becomes a problem as the Monsterling starts to grow out of it. With each passing growth spurt, Hyehehe starts to snatch strips of fabric away from other young Monsters' blankets, baskets and blouses to stitch together...
+
+#BABY ELECTRICS#
+Monsters/Monster_wibbler_young=Young Wubbox
+Monsters/Monster_wibbler_young_bio=Young Wubbox Bio
+
+
+#CELESTIALS#
+Monsters/Monster_hornacle=Hornacle
+Monsters/Monster_hornacle_bio=Ancient legends tell of a cacophony that lasted eons. Yet from this primordial clangor, a wave of harmony swelled, crested, and crashed across the void, pooling into a placid sea of euphony and starlight. Thus the living ocean was formed. Reflected in its shimmering surface, the distant twinkle of Ocean's Tears echoes with the Celestial Hornacle's triumphant song, heralding an age of music - a harbinger of good news and even better grooves.
+Monsters/Monster_loodvigg=Loodvigg
+Monsters/Monster_loodvigg_bio=Shadow made manifest, the daunting and unfathomable Loodvigg performs its Magnum Opus, celebrating the delicate interplay between shadow and light. With elegantly webbed fingers poised high above its fine clavier, each mighty strike of the keys sends ripples across the Monster World. Its hypnotic influence is felt by all Shadow-born, who find themselves longing for a place they have never known - yet, somehow - have known all along.
+Monsters/Monster_blasoom=Blasoom
+Monsters/Monster_blasoom_bio=The Blasoom sprouted to life from the first cosmic dust -  burgeoning, blooming, laying down roots and grooves for all Plant-born. Ideas of purest imagination and possibility can be found lining the inner wall of its majestic head bloom, if one only had the courage to peer inside. This Celestial serves to cross-pollinate vibes and grooves across the Monster World, while amplifying its perennial message: to emerge from dormancy and effloresce in a spectacular profusion of song, synchrony, and photosynthesis.
+Monsters/Monster_torrt=Torrt
+Monsters/Monster_torrt_bio=Drawn from the reaches of the Earthen Constellation, the Torrt measures time for all eternity. This monster echoes the heart beat of every earth elemental keeping each firmly grounded in their worlds and their souls. Its carapace shields it from the cacophony of the cosmos, even as it amplifies its own never-ending rhythm; transmitting to terrestrial descendents an infinitude of groove.
+Monsters/Monster_scaratar=Scaratar
+Monsters/Monster_scaratar_bio=The Scaratar is the original galactic guru: the fundamental flower child who, despite its celestial origins is the poison constellation, is nonetheless the antidote to bad vibes and disharmony everywhere. With its inspiring, other-worldly sound effects reverberating throughout the cosmos, it calls upon all Poison Elementals to commune with each other and to gather in harmony with others.
+Monsters/Monster_syncopite=Syncopite
+Monsters/Monster_syncopite_bio=The Syncopite​ was born of a seismic event during which the silence of the primordial cosmic hush grew so heavy, it collapsed under its own weight and compressed into a dense, luminous mass. The Syncopite splintered off from this celestial whole - a living megalith of crystal and rock, exploding and retracting in a percussive celebration of music and life. Its crystalline core and rocky surface reflect, retract, and absorb astral groove-lengths, while keeping time to the rhythm of the Monster World.
+Monsters/Monster_attmoz=Attmoz
+Monsters/Monster_attmoz_bio=Just as air is not seen yet is clearly felt, so is the Attmoz's influence invisible, yet keenly perceived by all Air Elementals across the Monster World. As the reification of Air itself, this mystical maestro strums sub-spatial sonic strings, summoning all Air-born to join in a stirring, euphonic jam session. Its monocular vision and unibrow notwithstanding. The song of the Attmoz is most assuredly available in stereo.
+Monsters/Monster_vhamp=Vhamp
+Monsters/Monster_vhamp_bio=After eons spent as a sentient, though incorporeal, mass of energy, the Vhamp finally got itself together – quite literally – and constructed its own physical form from random detritus scattered about the universe. More self-assembled than self-actualized, the Vhamp nonetheless seeks to discover its true self through musical experimentation and purposeful self-reflection. With its pipes, gears, bellows, and levers, the Vhamp is an extraordinary aggregate of basic parts working in complex harmony. It exhibits a steady tempo, smooth airflow dynamics, and wobbly suspension.
+Monsters/Monster_furnoss=Furnoss
+Monsters/Monster_furnoss_bio=The Furnoss is said to have been forged in the living core of Fire and then expelled into the stars above in a prehistoric eruption. Once settled in the sky, it roared to life, throwing off sparks and casting light down on the world below. Possessing smoldering patience, a molten heart, and searing wisdom, it is the symbolic hearth around which all Fire-born gather. With its soul ablaze and its heart on its sleeve, Furnoss ignites the flames of inspiration, leading its fiery bandmates in a combustion of song and inextinguishable joy.
+Monsters/Monster_glaishur=Glaishur
+Monsters/Monster_glaishur_bio=The embodiment of 'cool' with the warmest heart imaginable - such is the nature of the Glaishur. Amidst a confluence of ice crystals, gravity, and chill vibes, this frosty behemoth first manifested and is as abiding and unflappable as the cosmos itself. The expression 'cooler heads prevailed' is believed to have originated with this Monster, known for its ability to settle arguments between its fellow Celestials. With its guttural chant resonating throughout the universe, the Glaishur strikes its drums, marking the slow - indeed, glacial - passage of time.
+Monsters/Monster_galvana=Galvana
+Monsters/Monster_galvana_bio=Yearly, the celestial cycle repeats itself anew, and the final monster of the cycle is the glowing Galvana. Powerful and pristine, this thunderous celestial guides its perfect pantheon, whilst also composing complex crescendos! Now known to even posses the spark of life within its galvanizing orb, Galvana is a popular and much revered celestial from the City to the frontiers of the farthest realms… 
+Monsters/Monster_plixie=Plixie
+Monsters/Monster_plixie_bio=As autumn reaches its zenith, the plasmic Plixie returns to the stars above the Floating City, watching the young monsters who reside there. Having played an instrumental role in rescuing the monsters from a dying world, Plixie takes particular interest in the wellbeing of the little cuties, often delivering treats and new toys for the young monsters. When not on the city, Plixie takes many adventures throuought the Lost world, discovering strange places and peculiar destinations at every turn.
+
+#SUPER-CELESTIALS#
+Monsters/Monster_light=Loch-nitt
+Monsters/Monster_light_bio=How ludicrous! The lanky Loch-nitt is a truly strange being, with an impressive neck, and long legs- or are they arms? Nobody is quite sure, including the Loch-nitt itself; The lavender legend just calls them l'arms! When not questioning it's own existence, this monster mystery's passions include knitting neck socks, stumbling over just about anything, and passionately playing it's clumsy heart out on its lyrologs. It's always careful not to break the strings, as they're handmade by another knitting monster from a distant land.
+Monsters/Monster_bone=Amoniterium
+Monsters/Monster_bone_bio=In a distant land, born of the tear of a dying star, a unique creature ruled the land... So begins the favorite story of the alluring Amoniterium. A radical role-player of its own class, this boisterous being loves playing make-believe, imagining all sorts of backstories and creating fun costumes. While its own origins remain a mystery, it can only imagine how it was created. No matter what, one thing's for sure: we know it'll become a part of the identity of every bone in the Amoniterium's well outfitted body! 
+Monsters/Monster_psychic=Talactic
+Monsters/Monster_psychic_bio=Macrocraniu- err, Talactic is close in brainpower to that of albert einstien, with a literal brainhead, it's easy to tell that Talactic is the supercelestial of the psychic element. As this monster is monster is a monster, you also must note that this supercelestial is big brain, and even knows 9 + 10.
+Monsters/Monster_faerie=Chordyrid
+Monsters/Monster_faerie_bio=WAS THAT THE SUPERCELESTIAL OF 87? Seriously, we're running out of things to say. Being the faerie Supercelestial, it's easy to tell that uhm, uhhh. Uhhhh. I think this is Cantorell's big cousin because I have no idea whats going on here.
+
+#SILLY-CELESTIALS#
+Monsters/Monster_peashooter=Peashooter
+Monsters/Monster_peashooter_bio=How can a single plant grow and shoot so\nmany peas so quickly? Peashooter says,\n"Hard work, commitment, and a healthy,\nwell-balanced breakfast of sunlight and\nhigh-fiber carbon dioxide make it all\npossible."\nThere also has been a rumor of one single and silly Peashooter\n travelling to the future and starting a beautiful relationship with one of the Gamma monsters...\n I wonder who that is?
+Monsters/Monster_pig=Pig
+Monsters/Monster_pig_bio=Don't let its innocent-looking snout fool you!\nThis mischievous monster has a knack for causing chaos wherever it goes. Known for its obsession with building strange contraptions and collecting shiny objects, Pig spends its days plotting elaborate schemes.\nDespite its questionable engineering skills, it never gives up on a project! \nome say its strange grunts are actually attempts at singing... though nobody has managed to understand the melody yet.
+Monsters/Monster_crewmate=Crewmate
+Monsters/Monster_crewmate_bio=From somewhere far beyond the Monster World, this mysterious little astronaut has landed among us! Though it doesn't seem to have a mouth, the Crewmate has installed upon it's visor some neon lights to make colorful spectacles for the other younger monsters. It spends most of its time wandering around, occasionally stopping to inspect suspicious-looking objects. Nobody knows exactly what it's looking for…
+
+#MONSTERS BEYOND#
+Monsters/Monster_misikiano=Misikiano
+Monsters/Monster_misikiano_bio=Misikiano bio
+
+#FLOWERS#
+Monsters/Monster_flowerning=Flowerning
+Monsters/Monster_flowerning_bio=Flowernings are wonderful little creatures from a very far away world that really love flowers. They use the magic inside flowers to grow even more flowers, which is pretty astonishing if you think about it.\n\nNo one really knows exactly how they do it. Some people say they can feel the magic inside every flower and help it spread. When a Flowerning is nearby, flowers start growing faster and gardens become enormous.n\\nSo if you ever see flowers appearing where there weren’t any before… a Flowerning was probably there. Just watch out for any double headed red flower...
+Monsters/Monster_flower3=Flower 3
+Monsters/Monster_flower3_bio=The third documented specimen from Flower Island, and the only one alongside Flowerning that managed to land on Floating City... These double headed flowers are mischievous little (not-very-little) beings that love to jump around! They tend to be "quiet pranksters", as they think their voice doesn't fit their look. And if you see their faces change- Don't escape, they're just trying to make you laugh!
+
+
+
 
 #ADULT OFFICIAL SINGLES#
 Monsters/Monster_potbelly=Potbelly
@@ -187,36 +277,8 @@ Monsters/composer/Monster_spunge_composer=Spunge
 Monsters/composer/Monster_spunge_composer_bio=Spunge bio
 Monsters/Monster_sprinklate_rare=Rare Sprinklate
 Monsters/Monster_sprinklate_rare_bio=Rare Sprinklate...the one alpha Sprinklate that ate too much chocolate...Good times. Anyway, this one particularly creative monster is made with a bit TOO much glitter on top of it, that it was shiny as heck, hence they were bullied in their childhood. You better feed it, or <color="red">he</color> will come...
-Monsters/Monster_yool_young=Young Yool
-Monsters/Monster_yool_young_bio=Young Yool Bio
-Monsters/Monster_jeeode_young=Young Jeeode
-Monsters/Monster_jeeode_young_bio=Young Jeeode Bio
-Monsters/Monster_brump_young=Young Brump
-Monsters/Monster_brump_young_bio=Young Brump Bio
-Monsters/Monster_boskus_young=Young Boskus
-Monsters/Monster_boskus_young_bio=Young Boskus bio
-Monsters/Monster_drummidary_young=Young Drummidary
-Monsters/Monster_drummidary_young_bio=Young Drummidary bio
-Monsters/Monster_krillby_young=Young Krillby
-Monsters/Monster_krillby_young_bio=Young Krillby bio
-Monsters/Monster_clamble_young=Young Clamble
-Monsters/Monster_clamble_young_bio=Young Clamble Bio
-Monsters/Monster_hyehehe_young=Young Hyehehe
-Monsters/Monster_hyehehe_young_bio=Young Hyehehe Bio
-Monsters/Monster_schmoochle_young=Young Schmoochle
-Monsters/Monster_schmoochle_young_bio=Young Schmoochle Bio
-Monsters/Monster_wibbler_young=Young Wubbox
-Monsters/Monster_wibbler_young_bio=Young Wubbox Bio
-Monsters/Monster_flowerning=Flowerning
-Monsters/Monster_flowerning_bio=Flowernings are wonderful little creatures from a very far away world that really love flowers. They use the magic inside flowers to grow even more flowers, which is pretty astonishing if you think about it.\n\nNo one really knows exactly how they do it. Some people say they can feel the magic inside every flower and help it spread. When a Flowerning is nearby, flowers start growing faster and gardens become enormous.n\\nSo if you ever see flowers appearing where there weren’t any before… a Flowerning was probably there. Just watch out for any double headed red flower...
-Monsters/Monster_flower3=Flower 3
-Monsters/Monster_flower3_bio=The third documented specimen from Flower Island, and the only one alongside Flowerning that managed to land on Floating City... These double headed flowers are mischievous little (not-very-little) beings that love to jump around! They tend to be "quiet pranksters", as they think their voice doesn't fit their look. And if you see their faces change- Don't escape, they're just trying to make you laugh!
-Monsters/Monster_peashooter=Peashooter
-Monsters/Monster_peashooter_bio=How can a single plant grow and shoot so\nmany peas so quickly? Peashooter says,\n"Hard work, commitment, and a healthy,\nwell-balanced breakfast of sunlight and\nhigh-fiber carbon dioxide make it all\npossible."\nThere also has been a rumor of one single and silly Peashooter\n travelling to the future and starting a beautiful relationship with one of the Gamma monsters...\n I wonder who that is?
-Monsters/Monster_pig=Pig
-Monsters/Monster_pig_bio=Don't let its innocent-looking snout fool you!\nThis mischievous monster has a knack for causing chaos wherever it goes. Known for its obsession with building strange contraptions and collecting shiny objects, Pig spends its days plotting elaborate schemes.\nDespite its questionable engineering skills, it never gives up on a project! \nome say its strange grunts are actually attempts at singing... though nobody has managed to understand the melody yet.
-Monsters/Monster_crewmate=Crewmate
-Monsters/Monster_crewmate_bio=From somewhere far beyond the Monster World, this mysterious little astronaut has landed among us! Though it doesn't seem to have a mouth, the Crewmate has installed upon it's visor some neon lights to make colorful spectacles for the other younger monsters. It spends most of its time wandering around, occasionally stopping to inspect suspicious-looking objects. Nobody knows exactly what it's looking for…
+
+
 
 Decoration/Decoration_sign_air=Air Sign
 Decoration/Decoration_sign_candy=Candy Sign
@@ -627,8 +689,7 @@ Monsters/Monster_rozele_bio=Someone would say the Rozele resembles a different m
 Monsters/Monster_maxillaphone=Maxillaphone
 Monsters/Monster_maxillaphone_bio=What... is that? A screw, a peanut looking creature- what’s next, it plays all sorts of bells and xylophones? Well yes. Maxillaphones are a symbiotic relationship between 2 different creatures, one with nowhere to stay and play its music, the other with an empty place deep inside, though how such a tragedy occurred is unknown. Either way, through their deep kinship they have all but merged into one, and they play happily together no matter what! The little one even installed some screws to keep its buddy’s hinge working smoothly!
 
-Monsters/Monster_misikiano=Misikiano
-Monsters/Monster_misikiano_bio=Misikiano bio
+
 
 Monsters/Monster_mammott_meduza=<ref>Monsters/Monster_mammott
 Monsters/Monster_mammott_meduza_bio=Mammott bio
@@ -673,40 +734,6 @@ Monsters/Monster_ffydill_bio=Ffidyll bio
 Monsters/Monster_arackulele=Arackulele
 Monsters/Monster_arackulele_bio=Arackulele bio
 
-
-#CELESTIALS#
-Monsters/Monster_hornacle=Hornacle
-Monsters/Monster_hornacle_bio=Ancient legends tell of a cacophony that lasted eons. Yet from this primordial clangor, a wave of harmony swelled, crested, and crashed across the void, pooling into a placid sea of euphony and starlight. Thus the living ocean was formed. Reflected in its shimmering surface, the distant twinkle of Ocean's Tears echoes with the Celestial Hornacle's triumphant song, heralding an age of music - a harbinger of good news and even better grooves.
-Monsters/Monster_loodvigg=Loodvigg
-Monsters/Monster_loodvigg_bio=Shadow made manifest, the daunting and unfathomable Loodvigg performs its Magnum Opus, celebrating the delicate interplay between shadow and light. With elegantly webbed fingers poised high above its fine clavier, each mighty strike of the keys sends ripples across the Monster World. Its hypnotic influence is felt by all Shadow-born, who find themselves longing for a place they have never known - yet, somehow - have known all along.
-Monsters/Monster_blasoom=Blasoom
-Monsters/Monster_blasoom_bio=The Blasoom sprouted to life from the first cosmic dust -  burgeoning, blooming, laying down roots and grooves for all Plant-born. Ideas of purest imagination and possibility can be found lining the inner wall of its majestic head bloom, if one only had the courage to peer inside. This Celestial serves to cross-pollinate vibes and grooves across the Monster World, while amplifying its perennial message: to emerge from dormancy and effloresce in a spectacular profusion of song, synchrony, and photosynthesis.
-Monsters/Monster_torrt=Torrt
-Monsters/Monster_torrt_bio=Drawn from the reaches of the Earthen Constellation, the Torrt measures time for all eternity. This monster echoes the heart beat of every earth elemental keeping each firmly grounded in their worlds and their souls. Its carapace shields it from the cacophony of the cosmos, even as it amplifies its own never-ending rhythm; transmitting to terrestrial descendents an infinitude of groove.
-Monsters/Monster_scaratar=Scaratar
-Monsters/Monster_scaratar_bio=The Scaratar is the original galactic guru: the fundamental flower child who, despite its celestial origins is the poison constellation, is nonetheless the antidote to bad vibes and disharmony everywhere. With its inspiring, other-worldly sound effects reverberating throughout the cosmos, it calls upon all Poison Elementals to commune with each other and to gather in harmony with others.
-Monsters/Monster_syncopite=Syncopite
-Monsters/Monster_syncopite_bio=The Syncopite​ was born of a seismic event during which the silence of the primordial cosmic hush grew so heavy, it collapsed under its own weight and compressed into a dense, luminous mass. The Syncopite splintered off from this celestial whole - a living megalith of crystal and rock, exploding and retracting in a percussive celebration of music and life. Its crystalline core and rocky surface reflect, retract, and absorb astral groove-lengths, while keeping time to the rhythm of the Monster World.
-Monsters/Monster_attmoz=Attmoz
-Monsters/Monster_attmoz_bio=Just as air is not seen yet is clearly felt, so is the Attmoz's influence invisible, yet keenly perceived by all Air Elementals across the Monster World. As the reification of Air itself, this mystical maestro strums sub-spatial sonic strings, summoning all Air-born to join in a stirring, euphonic jam session. Its monocular vision and unibrow notwithstanding. The song of the Attmoz is most assuredly available in stereo.
-Monsters/Monster_vhamp=Vhamp
-Monsters/Monster_vhamp_bio=After eons spent as a sentient, though incorporeal, mass of energy, the Vhamp finally got itself together – quite literally – and constructed its own physical form from random detritus scattered about the universe. More self-assembled than self-actualized, the Vhamp nonetheless seeks to discover its true self through musical experimentation and purposeful self-reflection. With its pipes, gears, bellows, and levers, the Vhamp is an extraordinary aggregate of basic parts working in complex harmony. It exhibits a steady tempo, smooth airflow dynamics, and wobbly suspension.
-Monsters/Monster_furnoss=Furnoss
-Monsters/Monster_furnoss_bio=The Furnoss is said to have been forged in the living core of Fire and then expelled into the stars above in a prehistoric eruption. Once settled in the sky, it roared to life, throwing off sparks and casting light down on the world below. Possessing smoldering patience, a molten heart, and searing wisdom, it is the symbolic hearth around which all Fire-born gather. With its soul ablaze and its heart on its sleeve, Furnoss ignites the flames of inspiration, leading its fiery bandmates in a combustion of song and inextinguishable joy.
-Monsters/Monster_glaishur=Glaishur
-Monsters/Monster_glaishur_bio=The embodiment of 'cool' with the warmest heart imaginable - such is the nature of the Glaishur. Amidst a confluence of ice crystals, gravity, and chill vibes, this frosty behemoth first manifested and is as abiding and unflappable as the cosmos itself. The expression 'cooler heads prevailed' is believed to have originated with this Monster, known for its ability to settle arguments between its fellow Celestials. With its guttural chant resonating throughout the universe, the Glaishur strikes its drums, marking the slow - indeed, glacial - passage of time.
-Monsters/Monster_galvana=Galvana
-Monsters/Monster_galvana_bio=Yearly, the celestial cycle repeats itself anew, and the final monster of the cycle is the glowing Galvana. Powerful and pristine, this thunderous celestial guides its perfect pantheon, whilst also composing complex crescendos! Now known to even posses the spark of life within its galvanizing orb, Galvana is a popular and much revered celestial from the City to the frontiers of the farthest realms… 
-Monsters/Monster_plixie=Plixie
-Monsters/Monster_plixie_bio=As autumn reaches its zenith, the plasmic Plixie returns to the stars above the Floating City, watching the young monsters who reside there. Having played an instrumental role in rescuing the monsters from a dying world, Plixie takes particular interest in the wellbeing of the little cuties, often delivering treats and new toys for the young monsters. When not on the city, Plixie takes many adventures throuought the Lost world, discovering strange places and peculiar destinations at every turn.
-Monsters/Monster_light=Loch-nitt
-Monsters/Monster_light_bio=How ludicrous! The lanky Loch-nitt is a truly strange being, with an impressive neck, and long legs- or are they arms? Nobody is quite sure, including the Loch-nitt itself; The lavender legend just calls them l'arms! When not questioning it's own existence, this monster mystery's passions include knitting neck socks, stumbling over just about anything, and passionately playing it's clumsy heart out on its lyrologs. It's always careful not to break the strings, as they're handmade by another knitting monster from a distant land.
-Monsters/Monster_bone=Amoniterium
-Monsters/Monster_bone_bio=In a distant land, born of the tear of a dying star, a unique creature ruled the land... So begins the favorite story of the alluring Amoniterium. A radical role-player of its own class, this boisterous being loves playing make-believe, imagining all sorts of backstories and creating fun costumes. While its own origins remain a mystery, it can only imagine how it was created. No matter what, one thing's for sure: we know it'll become a part of the identity of every bone in the Amoniterium's well outfitted body! 
-Monsters/Monster_psychic=Talactic
-Monsters/Monster_psychic_bio=Macrocraniu- err, Talactic is close in brainpower to that of albert einstien, with a literal brainhead, it's easy to tell that Talactic is the supercelestial of the psychic element. As this monster is monster is a monster, you also must note that this supercelestial is big brain, and even knows 9 + 10.
-Monsters/Monster_faerie=Chordyrid
-Monsters/Monster_faerie_bio=WAS THAT THE SUPERCELESTIAL OF 87? Seriously, we're running out of things to say. Being the faerie Supercelestial, it's easy to tell that uhm, uhhh. Uhhhh. I think this is Cantorell's big cousin because I have no idea whats going on here.
 
 Structures/Structure_breeding=Breeding Structure
 Structures/Structure_breeding_bio=This peculiar structure has been in use since the golden age of the Monster World, and little has changed since that time. Once it is old enough, a Monster can spontaneously produce an egg containing all of its genetic and elemental information, which is then placed onto one of the 'bowls' of the machine. These eggs, which are truly more like spores, slowly seep out their 'precious bodily fluids' down the twin drains of the structure and magically co-mingle in the center vessel, until a new egg is produced! The process is complicated though, as one breeding combination can have many possible outcomes.
