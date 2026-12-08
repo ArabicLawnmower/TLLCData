@@ -104,6 +104,7 @@ Decoration/Decoration_test9
 Decoration/Decoration_test10
 Decoration/Decoration_test12
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -265,6 +266,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -423,6 +425,7 @@ Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_sakurra
 Monsters/Monster_banjaw
+Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
 Monsters/Monster_cranile
 Monsters/Monster_gloptic
@@ -433,13 +436,15 @@ Monsters/Monster_reebro
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
 Monsters/Monster_blipsqueak
+Decoration/Dog
+Decoration/Peter
 -
 monster_rares:
 Monsters/Monster_oaktopus_rare
 -
 decorations:
 Decoration/Dog
-Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_test
 Decoration/Decoration_test1
 Decoration/Decoration_test2
@@ -487,6 +492,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -568,6 +574,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -656,6 +663,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -744,6 +752,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -910,6 +919,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Decoration_gbluff
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1011,6 +1021,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1090,6 +1101,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1191,6 +1203,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1280,6 +1293,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1365,6 +1379,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1403,11 +1418,9 @@ Monsters/Monster_dipster_4
 Monsters/Monster_dipster_5
 Monsters/Monster_dipster_6
 Monsters/Monster_dipster_7
+Decoration/Dog
 -
 decorations:
-Decoration/Dog
-Decoration/Dog
-Decoration/Dog
 Decoration/Dog
 Decoration/NaturalRock
 Decoration/Lavendeye
@@ -1489,6 +1502,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1565,6 +1579,7 @@ Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1654,6 +1669,7 @@ Decoration/Decoration_test9
 Decoration/Decoration_test10
 Decoration/Decoration_test12
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
@@ -1744,6 +1760,7 @@ Decoration/Decoration_test9
 Decoration/Decoration_test10
 Decoration/Decoration_test12
 Decoration/Dog
+Decoration/Peter
 Decoration/Decoration_spam
 Decoration/Decoration_sign_air
 Decoration/Decoration_sign_candy
