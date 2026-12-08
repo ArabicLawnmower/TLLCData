@@ -424,8 +424,9 @@ Monsters/Monster_clamble
 Monsters/Monster_sakurra
 Monsters/Monster_banjaw
 Monsters/Monster_shellbeat
-Monsters/Monster_cranile Vortex=2
-Monsters/Monster_synthfly Vortex=1
+Monsters/Monster_cranile
+Monsters/Monster_gloptic
+Monsters/Monster_synthfly
 Monsters/Monster_schmoochle
 Monsters/Monster_plixie
 Monsters/Monster_reebro
