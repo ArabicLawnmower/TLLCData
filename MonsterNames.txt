@@ -358,6 +358,12 @@ Doggy
 Arf
 Bark
 Woof
+Douglas
+Walter
+;
+Decoration/Peter
+Petah
+Peter
 ;
 Monsters/Monster_choral
 Coralline
