@@ -85,6 +85,8 @@ Monsters/Monster_meduza diamonds=1000 undead 0 100 coins=10@80@coins=1000 Supern
 Monsters/Monster_pummel diamonds=70 water@earth@plant 43200 25 coins=1@72@coins=260 Natural pummel,pummel 4 0
 Monsters/Monster_pummel_meduza diamonds=70 water@earth@plant 43200 25 coins=1@72@coins=260 Natural pummel,pummel 4 0
 
+Monsters/Monster_shrubb diamonds=150 plant@rock 28800 3 coins=1@72@coins=210 Natural shrubb,shrubb 4 0
+
 Monsters/Monster_trox diamonds=70 water@earth@cold 43200 25 coins=1@72@coins=260 Natural trox,trox 4 0
 
 Monsters/Monster_knucklehead diamonds=550 faerie@light 36000 50 coins=1@72@coins=200 Magical knucklehead,knucklehead 6 0
@@ -120,6 +122,7 @@ Monsters/Monster_drummidary_young diamonds=1500 fire@plant@cold@air@earth 130800
 Monsters/Monster_hyehehe_young diamonds=630 mythical 28800 30 coins=2@60@coins=120 Mythical hyehehe,hyehehe_young 6 0
 Monsters/Monster_clamble_young diamonds=300 earth@plant@cold 43200 25 coins=1@72@coins=260 Natural clamble,clamble_young 4 0
 Monsters/Monster_boskus_young diamonds=200 cold@fire 14400 2 coins=1@120@coins=90 Natural boskus,boskus_young 6 0
+Monsters/Monster_shrubb_young diamonds=150 plant@rock 28800 3 coins=1@80@coins=100 Natural shrubb_young,shrubb_young 4 0
 
 Monsters/Monster_deedge_young diamonds=1000 plant@cold@air@water 100800 10 coins=10@60@coins=400 Natural deedge,deedge_young 4 0
 
