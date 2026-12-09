@@ -680,6 +680,9 @@ Monsters/Monster_whimstlop_bio=The inner machinations of the Whimstlop are an en
 Monsters/Monster_whimstlop_meduza=<ref>Monsters/Monster_whimstlop
 Monsters/Monster_whimstlop_meduza_bio=The inner machinations of the Whimstlop are an enigma. What's seen on the outside of this passive monster is merely a suit of armor, with its "helmet" portion enlarged by the wielding of discarded armor from its youth. Its organic aspects lie beneath its metallic sheathing, with the only visible parts being a singular eye (it lost the other one) and two twig-like legs (surprisingly strong given the burden of lifting its armor). Depending on its environment, a Whimstlop can don an armor of a different material to fit its current needs. Sometimes they work as part-time leafblowers, expelling much of the dirt and grime its other monster pals bring in.
 
+Monsters/Monster_shrubb=Shrubb
+Monsters/Monster_shrubb_bio=Shrubb seedlings babble and drool, constantly experimenting with novel vocal sound effects. They possess innate musicality and rhythm control from the moment they hatch. While young, Shrubbs remain firmly planted in pot-like capsules, the knotted, bark-like texture of which hinting at a long-leggedy stature.
+
 Monsters/Monster_sakurra=Sakurra
 Monsters/Monster_sakurra_bio=Is that a Bowgart? Here? No— it’s the Sakurra! Often confused for a Bowgart, the Sakurra is actually a distant cousin of the Bowgart! Unlike the Bowgart, however, the Sakurra doesn’t produce its own instrument. Instead, it hand-crafts it from the highest quality trees that are able to grow on such a horrendous landscape. You also may notice that the Sakurra's flowers have grown over time, and they prefer to wear it as hat!
 
