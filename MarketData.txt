@@ -65,6 +65,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 Structures/Structure_breeding
@@ -145,6 +146,7 @@ Monsters/composer/Monster_spunge_composer
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 ;
@@ -236,6 +238,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_masher
+Structures/Structure_mine
 Structures/Structure_breeding_city
 Structures/Structure_jukebox
 -
@@ -351,6 +354,7 @@ Decoration/Obstacle_placable_Knott_10
 -
 structures:
 Structures/Structure_amalgamator
+Structures/Structure_mine
 Structures/Structure_crafter
 Structures/Structure_bakery
 Structures/Structure_timemachine
@@ -460,6 +464,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_breeding
@@ -540,6 +545,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 -
@@ -629,6 +635,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_breeding
 Structures/Structure_timemachine
@@ -718,6 +725,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 -
@@ -881,6 +889,7 @@ Decoration/Decoration_gbluff
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_breeding_undof
@@ -994,6 +1003,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 -
@@ -1074,6 +1084,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 -
@@ -1175,6 +1186,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_bass
+Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_crafter
 Structures/Structure_bakery
@@ -1259,6 +1271,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 -
@@ -1322,6 +1335,7 @@ Monsters/Monster_furcorn
 Monsters/Monster_ffydill
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 ;
@@ -1345,6 +1359,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 -
@@ -1442,6 +1457,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_bass
+Structures/Structure_mine
 Structures/Structure_timemachine
 ;
 MG
@@ -1476,6 +1492,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 -
@@ -1553,6 +1570,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 -
@@ -1725,6 +1743,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_breeding_undof
+Structures/Structure_mine
 Structures/Structure_timemachine
 -
 deco_paths:
