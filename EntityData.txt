@@ -355,104 +355,104 @@ Candy_path8 coins=500 0 0
 
 Monsters/Monster_toejammer coins=400 water 300 5 coins=1@120@coins=60 Natural toejammer,toejammer 0 0
 
-Decoration/Decoration_test coins=100 xpWhenPlaced:100 2 0
-Decoration/Decoration_test1 coins=100 xpWhenPlaced:100 2 0
-Decoration/Decoration_test2 coins=300 xpWhenPlaced:100 5 0
-Decoration/Decoration_test3 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test4 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test5 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test6 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test7 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test8 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test9 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test10 coins=200 xpWhenPlaced:100 5 1
-Decoration/Decoration_test11 coins=200 xpWhenPlaced:100 5 0
-Decoration/Decoration_test12 coins=200 xpWhenPlaced:100 5 0
+Decoration/Decoration_test coins=100 Deco xpWhenPlaced:100 2 0
+Decoration/Decoration_test1 coins=100 Deco xpWhenPlaced:100 2 0
+Decoration/Decoration_test2 coins=300 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test3 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test4 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test5 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test6 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test7 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test8 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test9 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test10 coins=200 Deco xpWhenPlaced:100 5 1
+Decoration/Decoration_test11 coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Decoration_test12 coins=200 Deco xpWhenPlaced:100 5 0
 
-Decoration/NaturalRock coins=500 xpWhenPlaced:300 5 0
-Decoration/Lavendeye coins=300 xpWhenPlaced:150 5 0
-Decoration/Kelpeyes coins=350 xpWhenPlaced:175 5 0
-Decoration/Childhoodtree coins=200 xpWhenPlaced:100 5 0
-Decoration/Hellspawn coins=666666 xpWhenPlaced:666 5 0
+Decoration/NaturalRock coins=500 Deco xpWhenPlaced:300 5 0
+Decoration/Lavendeye coins=300 Deco xpWhenPlaced:150 5 0
+Decoration/Kelpeyes coins=350 Deco xpWhenPlaced:175 5 0
+Decoration/Childhoodtree coins=200 Deco xpWhenPlaced:100 5 0
+Decoration/Hellspawn coins=666666 Deco xpWhenPlaced:666 5 0
 
-Decoration/Decoration_gbluff coins=5000 xpWhenPlaced:50000 0 0
+Decoration/Decoration_gbluff coins=5000 Deco xpWhenPlaced:50000 0 0
 
-Decoration/Decoration_knott coins=20000 xpWhenPlaced:100 0 0
-Decoration/Decoration_mors coins=15000 xpWhenPlaced:100 0 0
+Decoration/Decoration_knott coins=20000 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_mors coins=15000 Deco xpWhenPlaced:100 0 0
 
-Decoration/Decoration_sign_air coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_candy coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_celestial coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_cold coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_crystal coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_dream coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_earth coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_electricity coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_faerie coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_fire coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_empty coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_gm coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_knottshurr coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_light coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_organ coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_plant coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_plasma coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_psychic coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_special coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_supercelestial coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_water coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_sign_bone coins=1500 xpWhenPlaced:100 0 0
-Decoration/Decoration_spam coins=2500 xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_air coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_candy coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_celestial coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_cold coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_crystal coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_dream coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_earth coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_electricity coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_faerie coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_fire coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_empty coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_gm coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_knottshurr coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_light coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_organ coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_plant coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_plasma coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_psychic coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_special coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_supercelestial coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_water coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_sign_bone coins=1500 Deco xpWhenPlaced:100 0 0
+Decoration/Decoration_spam coins=2500 Deco xpWhenPlaced:100 0 0
 
-Decoration/Obstacle_EM_1 coins=-100 25
-Decoration/Obstacle_EM_2 coins=-500 50
-Decoration/Obstacle_EM_3 coins=-1000 75
-Decoration/Obstacle_EM_4 coins=-100 25
-Decoration/Obstacle_EM_5 coins=-500 50
-Decoration/Obstacle_EM_6 coins=-1000 75
+Decoration/Obstacle_EM_1 coins=-100 Deco 25
+Decoration/Obstacle_EM_2 coins=-500 Deco 50
+Decoration/Obstacle_EM_3 coins=-1000 Deco 75
+Decoration/Obstacle_EM_4 coins=-100 Deco 25
+Decoration/Obstacle_EM_5 coins=-500 Deco 50
+Decoration/Obstacle_EM_6 coins=-1000 Deco 75
 
-Decoration/Obstacle_placable_EM_1 diamonds=3 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_EM_2 diamonds=6 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_EM_3 diamonds=9 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_EM_4 diamonds=5 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_EM_5 diamonds=10 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_EM_6 diamonds=15 xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_EM_1 diamonds=3 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_EM_2 diamonds=6 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_EM_3 diamonds=9 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_EM_4 diamonds=5 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_EM_5 diamonds=10 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_EM_6 diamonds=15 Deco xpWhenPlaced:100 0 0
 
-Decoration/Obstacle_Candy_1 coins=-4000 25
-Decoration/Obstacle_Candy_2 coins=-25000 50
-Decoration/Obstacle_Candy_3 coins=-33000 75
-Decoration/Obstacle_Candy_4 coins=-9000 25
-Decoration/Obstacle_Candy_5 coins=-100000 50
-Decoration/Obstacle_Candy_6 coins=-110000 75
+Decoration/Obstacle_Candy_1 coins=-4000 Deco 25
+Decoration/Obstacle_Candy_2 coins=-25000 Deco 50
+Decoration/Obstacle_Candy_3 coins=-33000 Deco 75
+Decoration/Obstacle_Candy_4 coins=-9000 Deco 25
+Decoration/Obstacle_Candy_5 coins=-100000 Deco 50
+Decoration/Obstacle_Candy_6 coins=-110000 Deco 75
 
-Decoration/Obstacle_placable_Candy_1 diamonds=1 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Candy_2 diamonds=2 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Candy_3 diamonds=3 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Candy_4 diamonds=2 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Candy_5 diamonds=5 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Candy_6 diamonds=10 xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Candy_1 diamonds=1 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Candy_2 diamonds=2 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Candy_3 diamonds=3 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Candy_4 diamonds=2 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Candy_5 diamonds=5 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Candy_6 diamonds=10 Deco xpWhenPlaced:100 0 0
 
-Decoration/Obstacle_Knott_1 diamonds=-1 Wool=1,BlueLog=1
-Decoration/Obstacle_Knott_2 diamonds=-1 Wool=3,BlueLog=2
-Decoration/Obstacle_Knott_3 diamonds=-2 Wool=5,BlueLog=4
-Decoration/Obstacle_Knott_4 diamonds=-1 Bone=1
-Decoration/Obstacle_Knott_5 diamonds=-2 Bone=3
-Decoration/Obstacle_Knott_6 diamonds=-3 Bone=5
-Decoration/Obstacle_Knott_7 diamonds=-2 Rock=1
-Decoration/Obstacle_Knott_8 diamonds=-3 Rock=3
-Decoration/Obstacle_Knott_9 diamonds=-4 Rock=5
-Decoration/Obstacle_Knott_10 diamonds=-5 Vortex=1
+Decoration/Obstacle_Knott_1 diamonds=-1 Wool=1,BlueLog=1 Deco
+Decoration/Obstacle_Knott_2 diamonds=-1 Wool=3,BlueLog=2 Deco
+Decoration/Obstacle_Knott_3 diamonds=-2 Wool=5,BlueLog=4 Deco
+Decoration/Obstacle_Knott_4 diamonds=-1 Bone=1 Deco
+Decoration/Obstacle_Knott_5 diamonds=-2 Bone=3 Deco
+Decoration/Obstacle_Knott_6 diamonds=-3 Bone=5 Deco
+Decoration/Obstacle_Knott_7 diamonds=-2 Rock=1 Deco
+Decoration/Obstacle_Knott_8 diamonds=-3 Rock=3 Deco
+Decoration/Obstacle_Knott_9 diamonds=-4 Rock=5 Deco
+Decoration/Obstacle_Knott_10 diamonds=-5 Vortex=1 Deco
 
-Decoration/Obstacle_placable_Knott_1 diamonds=3 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_2 diamonds=5 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_3 diamonds=10 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_4 diamonds=3 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_5 diamonds=5 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_6 diamonds=10 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_7 diamonds=3 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_8 diamonds=5 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_9 diamonds=10 xpWhenPlaced:100 0 0
-Decoration/Obstacle_placable_Knott_10 diamonds=10 xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_1 diamonds=3 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_2 diamonds=5 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_3 diamonds=10 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_4 diamonds=3 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_5 diamonds=5 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_6 diamonds=10 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_7 diamonds=3 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_8 diamonds=5 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_9 diamonds=10 Deco xpWhenPlaced:100 0 0
+Decoration/Obstacle_placable_Knott_10 diamonds=10 Deco xpWhenPlaced:100 0 0
 
 
 Decoration/Dog food=2000 Dog xpWhenPlaced:100 20 0
