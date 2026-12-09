@@ -455,7 +455,7 @@ Decoration/Obstacle_placable_Knott_9 diamonds=10 xpWhenPlaced:100 0 0
 Decoration/Obstacle_placable_Knott_10 diamonds=10 xpWhenPlaced:100 0 0
 
 
-Decoration/Dog food=2000 nigthmare xpWhenPlaced:100 20 0
+Decoration/Dog food=2000 nightmare xpWhenPlaced:100 20 0
 Decoration/Peter food=10000 xpWhenPlaced:2000 20 0
 
 
