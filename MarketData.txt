@@ -1442,6 +1442,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_bass
+Structures/Structure_timemachine
 ;
 MG
 monsters:
@@ -1632,6 +1633,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_disharmonizer
+Structures/Structure_timemachine
 -
 deco_paths:
 EM_path1
@@ -1723,6 +1725,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_breeding_undof
+Structures/Structure_timemachine
 -
 deco_paths:
 EM_path1
