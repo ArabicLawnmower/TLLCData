@@ -209,6 +209,7 @@ Monsters/Monster_dipster_7 20
 Meteor 99999 32
 Monsters/Monster_ghazt_undof 15
 Monsters/Monster_handmond_new 15
+Monsters/Monster_handmond=Monsters/Monster_handmond_new 15
 ;
 ED 111111 35
 Monsters/Monster_ghazt_undof 18
