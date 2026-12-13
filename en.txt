@@ -277,6 +277,8 @@ Monsters/composer/Monster_spunge_composer=Spunge
 Monsters/composer/Monster_spunge_composer_bio=Spunge bio
 Monsters/Monster_sprinklate_rare=Rare Sprinklate
 Monsters/Monster_sprinklate_rare_bio=Rare Sprinklate...the one alpha Sprinklate that ate too much chocolate...Good times. Anyway, this one particularly creative monster is made with a bit TOO much glitter on top of it, that it was shiny as heck, hence they were bullied in their childhood. You better feed it, or <color="red">he</color> will come...
+Monsters/Monster_potbelly_rare=Rare Potbelly
+Monsters/Monster_potbelly_rare_bio=Can you spot the Rare Potbelly?... No seriously, those weights are pretty heavy, and it needs a spotter. This monster is focused on self-improvement wherever possible, which sets it apart from the common variety that is more than happy to remain weak and soft.
 
 
 
