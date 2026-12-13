@@ -160,6 +160,7 @@ Monsters/Monster_reebro
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
 Monsters/Monster_blipsqueak
+Monsters/Monster_olga
 ;
 TI:
 Monsters/Monster_reedling_young_singer
