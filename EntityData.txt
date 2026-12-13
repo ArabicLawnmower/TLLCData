@@ -189,7 +189,7 @@ Monsters/Monster_theremind coins=400 psychic 14400 10 coins=1@120@coins=90 Magic
 Monsters/Monster_theremind_meduza coins=400 psychic 14400 10 coins=1@120@coins=90 Magical theremind,theremind 6 0
 
 Monsters/Monster_handmond coins=400 organ 14400 10 coins=1@65@coins=450 Lost handmond,handmond 6 0
-Monsters/Monster_handmond_new coins=400 organ 14400 10 coins=1@65@coins=450 Lost handmond,handmond 6 0
+Monsters/Monster_handmond_new coins=400 organ 14400 10 coins=1@65@coins=450 Lost handmond,handmond_new 6 0
 Monsters/Monster_whimstlop diamonds=250 organ@air@earth 14400 10 coins=2@120@coins=650 Lost whimstlop,whimstlop 8 0
 Monsters/Monster_sakurra diamonds=500 organ@cold@fire 28800 10 coins=3@240@coins=850 Lost sakurra,sakurra 11 0
 Monsters/Monster_rozele diamonds=500 organ@S2 28800 10 coins=3@240@coins=850 Lost rozelay,rozelay 11 0
@@ -529,7 +529,7 @@ Monsters/Monster_cranile diamonds=140 cold@bone 28800 15 coins=1@80@coins=90 Mag
 Monsters/Monster_banjaw diamonds=230 water@fire@bone 28800 15 coins=1@80@coins=90 Magical cranile,cranile 4 0
 Monsters/Monster_synthfly diamonds=300 organ@plant@water@fire@psychic 14400 10 coins=1@120@coins=90 Lost synthfly,synthfly 6 0
 
-Monsters/Monster_banno_new diamonds=100 air@water@faerie 46800 30 coins=1@72@coins=260 Magical banno,banno 6 0
+Monsters/Monster_banno_new diamonds=100 air@water@faerie 46800 30 coins=1@72@coins=260 Magical banno,banno_new 6 0
 
 Monsters/Monster_ziggurab_young diamonds=300 earth@cold@fire 43200 25 coins=1@72@coins=260 Natural ziggurab,ziggurab_young 4 0
 
