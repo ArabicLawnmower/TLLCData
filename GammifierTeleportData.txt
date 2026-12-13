@@ -4,3 +4,4 @@
 # Optional diamond cost at the end of the line (default 10):   Monsters/Monster_x=Island 25   or   Monsters/Monster_x=Island>Monsters/Monster_final 25
 # Island = the island code (EM, Desert, Organs, NV, City ...).
 Monsters/Monster_potbellyGM=NV 65
+Monsters/Monster_olga=Organs 50
