@@ -677,6 +677,9 @@ Monsters/Monster_handmond_bio=Handmond bio yeah i'll add it someday, goon priori
 Monsters/Monster_handmond_new=Handmond
 Monsters/Monster_handmond_new_bio=Handmond bio goon priorities I said, what are ya lookin at?
 
+Monsters/Monster_sah=Sah
+Monsters/Monster_sah_bio=Would you look at that, it's Sah--- elder Sah, probably. No one knows where this weird-looking parent of our beloved Sah comes from. Some "Clavi" monster made sure to banish this relative from the original Terra of Organs.
+
 Monsters/Monster_whimstlop=Whimstlop
 Monsters/Monster_whimstlop_bio=The inner machinations of the Whimstlop are an enigma. What's seen on the outside of this passive monster is merely a suit of armor, with its "helmet" portion enlarged by the wielding of discarded armor from its youth. Its organic aspects lie beneath its metallic sheathing, with the only visible parts being a singular eye (it lost the other one) and two twig-like legs (surprisingly strong given the burden of lifting its armor). Depending on its environment, a Whimstlop can don an armor of a different material to fit its current needs. Sometimes they work as part-time leafblowers, expelling much of the dirt and grime its other monster pals bring in.
 Monsters/Monster_whimstlop_meduza=<ref>Monsters/Monster_whimstlop
@@ -1194,8 +1197,8 @@ str_island_EM_bio=Lurking in the depths of the "Evergreen woods", the evergrowin
 
 str_island_Organs=Terra of Organs
 str_island_Organs_bio=Ah, To Terra ton Organon, beautiful place, overprotective but charming. Someone might say it's gross... AND I TOTALLY AGREE WITH IT WHAT THE HELL IS THA- *TV Static* No one has ever survived here. Only the sturdiest and the most adamant Monsters can stay. Like Handmond, it's "Dyed-In-The-Wool"... it even lost it's skin while living here and still survived. Heck! It's even happier than before! And it wants to show you something.
-str_island_Organs=Ton Organon
-str_island_Organs_bio=The apocalypse has taken us all... After our organs have been harvested, we survive in the ruins of the corpses, trying to make our memories worth remembering.
+str_island_TonOrganon=Ton Organon
+str_island_TonOrganon_bio=The apocalypse has taken us all... After our organs have been harvested, we survive in the ruins of the corpses, trying to make our memories worth remembering. Our precious vocalists' chords, now dismembered, have been replaced by vocal synthesizers, such as our Plixie chose to have strings. Cybop had it better- being already a creature of recycled parts, it managed to keep similiar resemblances to it's past voice.
 str_island_Knottshurr=Knottshurr Island
 str_island_Knottshurr_bio=Knottshurr Island bio
 
