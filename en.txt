@@ -1194,6 +1194,8 @@ str_island_EM_bio=Lurking in the depths of the "Evergreen woods", the evergrowin
 
 str_island_Organs=Terra of Organs
 str_island_Organs_bio=Ah, To Terra ton Organon, beautiful place, overprotective but charming. Someone might say it's gross... AND I TOTALLY AGREE WITH IT WHAT THE HELL IS THA- *TV Static* No one has ever survived here. Only the sturdiest and the most adamant Monsters can stay. Like Handmond, it's "Dyed-In-The-Wool"... it even lost it's skin while living here and still survived. Heck! It's even happier than before! And it wants to show you something.
+str_island_Organs=Ton Organon
+str_island_Organs_bio=The apocalypse has taken us all... After our organs have been harvested, we survive in the ruins of the corpses, trying to make our memories worth remembering.
 str_island_Knottshurr=Knottshurr Island
 str_island_Knottshurr_bio=Knottshurr Island bio
 
