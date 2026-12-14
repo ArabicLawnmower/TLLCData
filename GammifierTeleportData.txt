@@ -5,3 +5,4 @@
 # Island = the island code (EM, Desert, Organs, NV, City ...).
 Monsters/Monster_potbellyGM=NV 65
 Monsters/Monster_olga=Organs 50
+Monsters/Monster_olga=TonOrganon 90
