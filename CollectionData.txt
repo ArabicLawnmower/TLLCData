@@ -141,6 +141,7 @@ Monsters/Monster_handmond
 Monsters/Monster_handmond_new
 Monsters/Monster_whimstlop
 Monsters/Monster_oaktopus
+Monsters/Monster_oaktopus_rare
 Monsters/Monster_theremind
 Monsters/Monster_denchuhs
 Monsters/Monster_boskus
