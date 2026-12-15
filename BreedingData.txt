@@ -99,7 +99,7 @@ Monsters/Monster_sakurra=Monsters/Monster_handmond_new+Monsters/Monster_boskus 4
 Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond 40
 Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond_new 40
 ;
-Organs:
+TonOrganon:
 Monsters/Monster_handmond 85
 Monsters/Monster_denchuhs 50
 Monsters/Monster_boskus 60
