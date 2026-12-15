@@ -427,6 +427,7 @@ Monsters/Monster_rozele
 Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_sakurra
+Monsters/Monster_ziggurab
 Monsters/Monster_banjaw
 Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
