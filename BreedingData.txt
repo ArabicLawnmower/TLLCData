@@ -99,6 +99,20 @@ Monsters/Monster_sakurra=Monsters/Monster_handmond_new+Monsters/Monster_boskus 4
 Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond 40
 Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond_new 40
 ;
+Organs:
+Monsters/Monster_handmond 85
+Monsters/Monster_denchuhs 50
+Monsters/Monster_boskus 60
+Monsters/Monster_cybop 60
+Monsters/Monster_clamble 50
+
+Monsters/Monster_whimstlop=Monsters/Monster_handmond+Monsters/Monster_cybop 40
+Monsters/Monster_whimstlop=Monsters/Monster_handmond_new+Monsters/Monster_cybop 40
+Monsters/Monster_sakurra=Monsters/Monster_handmond+Monsters/Monster_boskus 40
+Monsters/Monster_sakurra=Monsters/Monster_handmond_new+Monsters/Monster_boskus 40
+Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond 40
+Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond_new 40
+;
 Candy:
 Monsters/Monster_toejammer_undof 85
 Monsters/Monster_kayna_undof 85
