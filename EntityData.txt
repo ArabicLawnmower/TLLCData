@@ -544,6 +544,10 @@ Monsters/Monster_ziggurab diamonds=300 earth@cold@fire 43200 25 coins=1@72@coins
 Monsters/Monster_periscorp diamonds=300 water@fire@psychic 43200 25 coins=1@72@coins=260 Magical periscorp,periscorp 4 0
 Monsters/Monster_fiddlement diamonds=300 cold@fire@light 43200 25 coins=1@72@coins=260 Magical fiddlement,fiddlement 4 0
 Monsters/Monster_repatillo diamonds=300 plant@earth@fire 43200 25 coins=1@72@coins=260 Natural repatillo,repatillo 4 0
+Monsters/Monster_riff diamonds=400 air@earth@water@cold 43200 25 coins=1@72@coins=260 Natural riff,riff 4 0
+Monsters/Monster_incisaur diamonds=300 plant@water@cold@fire 43200 25 coins=1@72@coins=260 Natural incisaur,incisaur 4 0
+
+
 
 
 
