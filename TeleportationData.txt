@@ -99,6 +99,7 @@ Monsters/Monster_gloptic_young=Monsters/Monster_gloptic 10
 Monsters/Monster_quibble_young=Monsters/Monster_quibble 10
 Monsters/Monster_ziggurab_young=Monsters/Monster_ziggurab 10
 Monsters/Monster_schmoochle_young=Monsters/Monster_schmoochle 10
+Monsters/Monster_clamble_young=Monsters/Monster_clamble 10
 Monsters/Monster_shellbeat= 0
 Monsters/Monster_oaktopus= 0
 Monsters/Monster_handmond= 0
@@ -122,6 +123,7 @@ Monsters/Monster_whimstlop= 0
 Monsters/Monster_theremind= 0
 Monsters/Monster_cybop= 0
 Monsters/Monster_boskus= 0
+Monsters/Monster_clamble_young=Monsters/Monster_clamble 10
 ;
 Knottshurr 0
 Monsters/Knott_1= 1
