@@ -156,6 +156,8 @@ Monsters/Monster_repatillo
 Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
 Monsters/Monster_shellbeat
+Monsters/Monster_riff
+Monsters/Monster_incisaur
 Monsters/Monster_cranile
 Monsters/Monster_maxillaphone
 Monsters/Monster_gloptic
@@ -187,6 +189,8 @@ Monsters/Monster_repatillo
 Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
 Monsters/Monster_shellbeat
+Monsters/Monster_riff
+Monsters/Monster_incisaur
 Monsters/Monster_cranile
 Monsters/Monster_maxillaphone
 Monsters/Monster_gloptic
