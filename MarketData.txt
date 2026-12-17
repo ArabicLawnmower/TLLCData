@@ -428,6 +428,9 @@ Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_sakurra
 Monsters/Monster_ziggurab
+Monsters/Monster_periscorp
+Monsters/Monster_repatillo
+Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
 Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
@@ -538,6 +541,9 @@ Monsters/Monster_denchuhs
 Monsters/Monster_clamble
 Monsters/Monster_sakurra
 Monsters/Monster_ziggurab
+Monsters/Monster_periscorp
+Monsters/Monster_repatillo
+Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
 Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
