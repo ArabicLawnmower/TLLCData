@@ -434,6 +434,8 @@ Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
 Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
+Monsters/Monster_riff
+Monsters/Monster_incisaur
 Monsters/Monster_cranile
 Monsters/Monster_gloptic
 Monsters/Monster_synthfly
@@ -547,6 +549,8 @@ Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
 Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
+Monsters/Monster_riff
+Monsters/Monster_incisaur
 Monsters/Monster_cranile
 Monsters/Monster_gloptic
 Monsters/Monster_synthfly
