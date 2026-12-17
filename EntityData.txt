@@ -540,6 +540,12 @@ Monsters/Monster_ziggurab_young diamonds=300 earth@cold@fire 43200 25 coins=1@72
 
 Monsters/Monster_ziggurab diamonds=300 earth@cold@fire 43200 25 coins=1@72@coins=260 Natural ziggurab,ziggurab 4 0
 
+Monsters/Monster_periscorp diamonds=300 water@fire@psychic 43200 25 coins=1@72@coins=260 Magical periscorp,periscorp 4 0
+Monsters/Monster_fiddlement diamonds=300 cold@fire@light 43200 25 coins=1@72@coins=260 Magical fiddlement,fiddlement 4 0
+Monsters/Monster_repatillo diamonds=300 plant@earth@fire 43200 25 coins=1@72@coins=260 Natural repatillo,repatillo 4 0
+
+
+
 Monsters/Monster_hyehehe diamonds=630 mythical-o 28800 30 coins=2@60@coins=120 Mythical hyehehe,hyehehe 6 0
 
 Monsters/Monster_floogull Relic=100 air@earth@fire 57600 5 coins=16@90@coins=7320 Natural floogull,floogull 0 0
