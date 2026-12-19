@@ -417,6 +417,7 @@ Organs
 monsters:
 Monsters/Monster_handmond
 Monsters/Monster_handmond_new
+Monsters/Monster_clackula
 Monsters/Monster_whimstlop
 Monsters/Monster_theremind
 Monsters/Monster_oaktopus
@@ -432,6 +433,7 @@ Monsters/Monster_periscorp
 Monsters/Monster_repatillo
 Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
+Monsters/Monster_gaddzooks
 Monsters/Monster_maxillaphone
 Monsters/Monster_shellbeat
 Monsters/Monster_riff
@@ -533,6 +535,7 @@ TonOrganon
 monsters:
 Monsters/Monster_handmond
 Monsters/Monster_handmond_new
+Monsters/Monster_clackula
 Monsters/Monster_whimstlop
 Monsters/Monster_olga
 Monsters/Monster_sah
