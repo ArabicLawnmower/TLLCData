@@ -1326,6 +1326,7 @@ str_class_Legendary=Legendary
 str_class_nightmare=Nightmare
 str_class_encased=Encased
 str_class_Misikiano=Coatimidi
+str_class_Primordial=Primordial
 
 str_teleporter=Symphonic Zeppelin
 str_teleporter2=Zeppelin
