@@ -12,7 +12,7 @@ Monsters/Monster_nogginGM
 Monsters/Monster_spungeGM
 Monsters/Monster_shellbeatGM
 Monsters/Monster_crancheeGM
-Monsters/Monster_tabicrab
+Monsters/Monster_tabicrab diamonds=12000
 -
 decorations:
 Decoration/Decoration_test
