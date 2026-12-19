@@ -12,6 +12,7 @@ Monsters/Monster_nogginGM
 Monsters/Monster_spungeGM
 Monsters/Monster_shellbeatGM
 Monsters/Monster_crancheeGM
+Monsters/Monster_tabicrab
 -
 decorations:
 Decoration/Decoration_test
