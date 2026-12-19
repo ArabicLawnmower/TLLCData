@@ -204,7 +204,7 @@ Monsters/Monster_whimstlop_meduza coins=400 organ@air@earth 14400 10 coins=1@120
 
 Monsters/Monster_bogle diamonds=2500 primordial-air 43200 25 coins=1@28@coins=400 Primordial bogle,bogle 10 0
 
-Monsters/Monster_clackula_young coins=4000 bone 14400 2 coins=1@120@coins=90 Magical clackula,clackula 6 0
+Monsters/Monster_clackula coins=4000 bone 14400 2 coins=1@120@coins=90 Magical clackula,clackula 6 0
 
 
 
