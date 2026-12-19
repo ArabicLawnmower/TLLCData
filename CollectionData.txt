@@ -139,6 +139,7 @@ Monsters/Monster_schmoochle
 Organs:
 Monsters/Monster_handmond
 Monsters/Monster_handmond_new
+Monsters/Monster_clackula
 Monsters/Monster_whimstlop
 Monsters/Monster_oaktopus
 Monsters/Monster_oaktopus_rare
@@ -155,6 +156,7 @@ Monsters/Monster_periscorp
 Monsters/Monster_repatillo
 Monsters/Monster_fiddlement
 Monsters/Monster_banjaw
+Monsters/Monster_gaddzooks
 Monsters/Monster_shellbeat
 Monsters/Monster_riff
 Monsters/Monster_incisaur
@@ -174,6 +176,7 @@ Monsters/Monster_olga
 TonOrganon:
 Monsters/Monster_handmond
 Monsters/Monster_handmond_new
+Monsters/Monster_clackula
 Monsters/Monster_whimstlop
 Monsters/Monster_sah
 Monsters/Monster_olga
