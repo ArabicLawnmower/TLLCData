@@ -8,6 +8,7 @@ Monsters/Monster_misikiano diamonds=500 misikiano 111111 40 coins=1@28@coins=550
 
 
 Monsters/Monster_jeeode_undof diamonds=1000 crystal 129600 40 coins=5@120@coins=60 Ethereal jeeode,jeeode 0 0
+Monsters/Monster_gaddzooks diamonds=3000 plasma@mech@crystal 369900 40 coins=15@240@coins=120 Ethereal gaddzooks,gaddzooks 0 0
 
 Monsters/Monster_neurochord diamonds=1650 plasma-o@organ 196967 55 coins=10@121@coins=120 Shifter neurochord,neurochord 0 0
 
@@ -202,6 +203,9 @@ Monsters/Monster_maxillaphone diamonds=750 organ@water@bone 28800 10 coins=3@240
 Monsters/Monster_whimstlop_meduza coins=400 organ@air@earth 14400 10 coins=1@120@coins=90 Lost whimstlop,whimstlop 6 0
 
 Monsters/Monster_bogle diamonds=2500 primordial-air 43200 25 coins=1@28@coins=400 Primordial bogle,bogle 10 0
+
+Monsters/Monster_clackula_young coins=4000 bone 14400 2 coins=1@120@coins=90 Magical clackula,clackula 6 0
+
 
 
 Monsters/Knott_1 diamonds=2000 knottshurr 0 10000000 diamonds=2,stars=10@43200@diamonds=2,stars=10 Lost ,Knott_1 0 0
