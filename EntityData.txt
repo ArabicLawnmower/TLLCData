@@ -335,8 +335,6 @@ Structures/Structure_timemachine coins=100 0 0
 
 Structures/Structure_stargazer coins=1 0 0
 
-Structures/Structure_gammifier
-
 Desert_path1 coins=100 0 0
 Desert_path2 coins=200 0 0
 Desert_path3 coins=300 0 0
