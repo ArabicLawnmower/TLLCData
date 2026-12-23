@@ -1,2 +1,3 @@
 # accounts that are allowed in WICHB
 
+clavignat
