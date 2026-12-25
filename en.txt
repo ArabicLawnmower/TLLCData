@@ -7,6 +7,15 @@ MonsterLockedBio=You didn't unlock this one yet. Search the shop. Loser. Ha. Hah
 
 gamma water pummel name - Wabdabuana (Raw asked tp add that here
 
+Structures/Structure_foodmaker=Food Maker
+Structures/Structure_foodmaker_bio=Makes food. what did you expect? oh, also launches it around ig.
+Structures/Structure_childmaker=Child Maker
+Structures/Structure_childmaker_bio=Makes children. Wowza! Make sure no trumpies' around!
+Structures/Structure_conveyor=Conveyor
+Structures/Structure_conveyor_bio=A conveyor... THE FIRST STRUCTURE THAT CAN ROTATE 4 DIRECTIONS?!?!
+Structures/Structure_portal=Portal
+Structures/Structure_portal_bio=A portal to bring food across islands... FOOD, NOT ENTITIES!!!!
+
 
 
 #GAMMIFIER#
