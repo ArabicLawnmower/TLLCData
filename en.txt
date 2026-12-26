@@ -15,6 +15,14 @@ Structures/Structure_conveyor=Conveyor
 Structures/Structure_conveyor_bio=A conveyor... THE FIRST STRUCTURE THAT CAN ROTATE 4 DIRECTIONS?!?!
 Structures/Structure_portal=Portal
 Structures/Structure_portal_bio=A portal to bring food across islands... FOOD, NOT ENTITIES!!!!
+Structures/Structure_conveyordouble=Two-Way Conveyor
+Structures/Structure_conveyordouble_bio=A conveyor that can go in two directions...! Well. 50% to go in one or the other. that's all it does.
+Structures/Structure_hungerpanellv1=Food Panel (Level 1)
+Structures/Structure_hungerpanellv1_bio=This great machine gets you food......... at a slow pace!
+Structures/Structure_hungerpanellv2=Food Panel (Level 2)
+Structures/Structure_hungerpanellv2_bio=This great machine gets you food......... at a decent pace!
+Structures/Structure_hungerpanellv3=Food Panel (Level 3)
+Structures/Structure_hungerpanellv3_bio=This great machine gets you food......... at a good pace!
 
 
 
