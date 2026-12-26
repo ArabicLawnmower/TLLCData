@@ -73,7 +73,7 @@ Structures/Structure_bakery
 Structures/Structure_breeding
 Structures/Structure_bass
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -156,7 +156,7 @@ Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 ;
@@ -252,7 +252,7 @@ Structures/Structure_mine
 Structures/Structure_breeding_city
 Structures/Structure_jukebox
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -373,7 +373,7 @@ Structures/Structure_crafter
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -619,7 +619,7 @@ Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -714,7 +714,7 @@ Structures/Structure_bakery
 Structures/Structure_breeding
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -807,7 +807,7 @@ Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -978,7 +978,7 @@ Structures/Structure_breeding_undof
 Structures/Structure_breeding_undof2
 Structures/Structure_breeding_undof3
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1174,7 +1174,7 @@ Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1281,7 +1281,7 @@ Structures/Structure_timemachine
 Structures/Structure_crafter
 Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1457,7 +1457,7 @@ Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1558,7 +1558,7 @@ Structures/Structure_bass
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 ;
@@ -1598,7 +1598,7 @@ Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1680,7 +1680,7 @@ Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1763,7 +1763,7 @@ structures:
 Structures/Structure_disharmonizer
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
@@ -1860,7 +1860,7 @@ Structures/Structure_breeding_undof
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
-Structures/Structure_childmaker coins=1000 coins=1000
+Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
 Structures/Structure_portal coins=1000
 -
