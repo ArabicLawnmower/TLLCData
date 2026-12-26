@@ -75,6 +75,8 @@ Structures/Structure_bass
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -158,6 +160,8 @@ Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 ;
 City
@@ -254,6 +258,8 @@ Structures/Structure_jukebox
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -375,6 +381,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -621,6 +629,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -716,6 +726,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -809,6 +821,8 @@ Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -980,6 +994,8 @@ Structures/Structure_breeding_undof3
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1176,6 +1192,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1283,6 +1301,8 @@ Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1459,6 +1479,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1560,6 +1582,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 ;
 MG
@@ -1600,6 +1624,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1682,6 +1708,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1765,6 +1793,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
@@ -1862,6 +1892,8 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1000
+Structures/Structure_hungerpanellv1 foodB=10000
 Structures/Structure_portal coins=1000
 -
 deco_paths:
