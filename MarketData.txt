@@ -66,6 +66,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_timemachine
@@ -499,6 +500,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -634,6 +636,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -730,6 +733,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -826,6 +830,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_timemachine
@@ -996,6 +1001,7 @@ Decoration/Obstacle_placable_Candy_6
 Decoration/Decoration_gbluff
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -1116,6 +1122,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -1203,6 +1210,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -1276,6 +1284,7 @@ Monsters/VOIDCORN_dream diamonds=666
 -
 structures:
 Structures/Structure_jukebox_dream
+Structures/Structure_masher
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
@@ -1318,6 +1327,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_bass
+Structures/Structure_masher
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_crafter
@@ -1409,6 +1419,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_crafter
+Structures/Structure_masher
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
@@ -1613,6 +1624,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_bass
+Structures/Structure_masher
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
@@ -1653,6 +1665,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -1737,6 +1750,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
@@ -1825,6 +1839,7 @@ Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_disharmonizer
+Structures/Structure_masher
 Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
@@ -1922,6 +1937,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_breeding_undof
 Structures/Structure_mine
 Structures/Structure_timemachine
@@ -1996,6 +2012,7 @@ monsters:
 Decoration/Decoration_spam
 -
 structures:
+Structures/Structure_masher
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
