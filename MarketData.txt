@@ -75,9 +75,9 @@ Structures/Structure_bass
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -160,9 +160,9 @@ Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 ;
 City
 monsters:
@@ -258,9 +258,9 @@ Structures/Structure_jukebox
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -381,9 +381,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -504,6 +504,12 @@ Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
 Structures/Structure_breeding
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 Organ_path1
@@ -594,6 +600,12 @@ structures:
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_breeding
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 ;
@@ -629,9 +641,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -726,9 +738,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -821,9 +833,9 @@ Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 Desert_path1
@@ -994,9 +1006,9 @@ Structures/Structure_breeding_undof3
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 Candy_path1
@@ -1108,6 +1120,12 @@ Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_bakery
 Structures/Structure_timemachine
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1192,9 +1210,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1258,6 +1276,12 @@ Monsters/VOIDCORN_dream diamonds=666
 -
 structures:
 Structures/Structure_jukebox_dream
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
 -
 monsters2:
 Monsters/Monster_mammott_dream
@@ -1301,9 +1325,9 @@ Structures/Structure_bakery
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1388,6 +1412,12 @@ Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 Desert_path1
@@ -1452,6 +1482,12 @@ Structures/Structure_crafter
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_bakery
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
 ;
 Ohio
 decorations:
@@ -1479,9 +1515,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 Desert_path1
@@ -1582,9 +1618,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 ;
 MG
 monsters:
@@ -1624,9 +1660,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1708,9 +1744,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1793,9 +1829,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1892,9 +1928,9 @@ Structures/Structure_timemachine
 Structures/Structure_foodmaker coins=1000
 Structures/Structure_childmaker coins=1000
 Structures/Structure_conveyor coins=1000
-Structures/Structure_conveyordouble coins=1000
+Structures/Structure_conveyordouble coins=1500
 Structures/Structure_hungerpanellv1 foodB=10000
-Structures/Structure_portal coins=1000
+Structures/Structure_portal coins=10000
 -
 deco_paths:
 EM_path1
@@ -1958,3 +1994,11 @@ Decoration/Decoration_sign_water
 WingTree
 monsters:
 Decoration/Decoration_spam
+-
+structures:
+Structures/Structure_foodmaker coins=1000
+Structures/Structure_childmaker coins=1000
+Structures/Structure_conveyor coins=1000
+Structures/Structure_conveyordouble coins=1500
+Structures/Structure_hungerpanellv1 foodB=10000
+Structures/Structure_portal coins=10000
