@@ -218,6 +218,8 @@ Monsters/Monster_flootfly=Floot Fly
 Monsters/Monster_flootfly_bio=The mystical Floot Fly is one of the most common monsters to stumble upon throughout the Lost Landscapes, as it's one of the friendliest monsters around! Floot-Flies love to throw tea parties in the most bizarre locations too! Invites to a tea party are always revered and accepted gleefully, as it's a great place to socialize and gossip!
 Monsters/Monster_clackula=Clackula
 Monsters/Monster_clackula_bio=Dapper Clackula doesn't have a mouth of its own with which to chitter-chatter about its many cultured interests, so the Bone Elemental leaves all the yammering to its loquacious little hands. If only they'd behave! When the lanky gentle-Mon's appendages get too snippy with dinner guests, it delivers the quickest of pin-point pinches to each chatterbox with its dainty fangs. While not enough to cause any pain, it's certainly enough to send a message: keep it classy!
+Monsters/Monster_clackula_clavi=Clackula
+Monsters/Monster_clackula_clavi_bio=Dapper Clackula doesn't have a mouth of its own with which to chitter-chatter about its many cultured interests, so the Bone Elemental leaves all the yammering to its loquacious little hands. If only they'd behave! When the lanky gentle-Mon's appendages get too snippy with dinner guests, it delivers the quickest of pin-point pinches to each chatterbox with its dainty fangs. While not enough to cause any pain, it's certainly enough to send a message: keep it classy!
 
 #ADULT OFFICIAL DOUBLES#
 Monsters/Monster_furcorn=Furcorn
@@ -236,6 +238,8 @@ Monsters/Monster_boskus=Boskus
 Monsters/Monster_boskus_bio=If you value your dignity, never challenge a Boskus to a thumb war! Years of lip-flubbering with its nasal digit have given this silly Monster a finger strong enough to lift broken-down Diggers and uproot even the most stubborn of stumps. Never trust Boskus.
 Monsters/Monster_ziggurab=Ziggurab
 Monsters/Monster_ziggurab_bio=The Ziggurab's stone shell evolved to protect its sweet, squashy insides. Telescoping shut when startled or sleeping; this creature is as tough as a fortress.	
+Monsters/Monster_ziggurab_clavi=Ziggurab
+Monsters/Monster_ziggurab_clavi_bio=Ziggurab Bio
 Monsters/Monster_periscorp=Periscorp
 Monsters/Monster_periscorp_bio=If Periscorp's eyes look familiar, you must have gazed upon the pupils of Psychic Island's Critters! Periscorps share a feed with those all-seeing eyeballs, storing its favorite footage within its gelatinous dorsal sacs. When these sacs are agitated by Periscorp's dual stingers, they play a brief soundbite from their stored footage - who knew the Psychic Island Critters had ears, too?
 Monsters/Monster_riff=Riff
@@ -562,6 +566,9 @@ Monsters/Monster_blipsqueak_bio=Before settling into its finalized form, this im
 
 Monsters/Monster_banjaw=Banjaw
 Monsters/Monster_banjaw_bio=Banjaw's principle tendon is 37 times stretchier than a Stritch Skin, 42 times tougher than a Diamond, and 100 times twangier than, well - anything! Pulling back this durable tendon allows this skeletal character to slingshot anything (or any Monster) great distances. Just beware that you don't get too close to that mighty ring of chompers on your way.
+
+Monsters/Monster_banjaw_clavi=Banjaw
+Monsters/Monster_banjaw_clavi_bio=Banjaw bio
 
 Monsters/Monster_gloptic=Gloptic
 Monsters/Monster_gloptic_bio=Gloptic bio
