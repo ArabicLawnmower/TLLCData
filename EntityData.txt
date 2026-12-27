@@ -186,6 +186,8 @@ Monsters/Monster_bone diamonds=10000 super-celestial 19 10000000 coins=4000@4320
 Monsters/Monster_psychic diamonds=10000 super-celestial 19 10000000 coins=4000@43200@coins=10000 Celestial-s psychic,psychic 8 0
 Monsters/Monster_faerie diamonds=10000 super-celestial 19 10000000 coins=4000@43200@coins=10000 Celestial-s faerie,faerie 8 0
 
+Monsters/Monster_terraurus diamonds=7500 celestial 19 10000000 coins=4000@43200@coins=10000 Defic terraurus,terraurus 8 0
+
 Monsters/Monster_phangler diamonds=500 water@fire 36000 15 coins=1@80@coins=90 Natural phangler,phangler 6 0
 Monsters/Monster_bridgit diamonds=750 faerie@earth@fire 36000 30 coins=1@72@coins=260 Magical bridgit,bridgit 6 0
 Monsters/Monster_frondley diamonds=750 psychic@faerie@light 36000 50 coins=1@72@coins=300 Magical frondley,frondley 6 0
@@ -474,6 +476,7 @@ Monsters/Monster_deedge_dream coins=500 nightmare 0 666666 coins=500@120@coins=6
 Monsters/Monster_likho_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_quibble_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_stogg_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
+Monsters/Monster_salasine_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_toejammer_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/Monster_ghazt_dream coins=500 nightmare 0 666666 coins=500@120@coins=60 nightmare , 0 0
 Monsters/VOIDCORN_dream coins=500 nightmare 0 150 coins=500@120@coins=60 nightmare , 0 0
@@ -574,6 +577,15 @@ Monsters/Monster_stitchekeys Vortex=1 mythical 72000 30 coins=2@80@coins=260 enc
 Monsters/Monster_skrip Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Skrip 0 0
 Monsters/Monster_sexophone Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Sexophone 0 0
 Monsters/Monster_moldbell Vortex=1 mythical 72000 30 coins=2@80@coins=260 encased ,Moldbell 0 0
+
+Monsters/Monster_sah_new diamonds=240 organ@mech 28800 15 coins=1@80@coins=90 Lost sah,sah 4 0
+Monsters/Monster_strombonin diamonds=500 mythical 65108 35 coins=10@120@coins=120 Mythical strombonin,strombonin 0 0
+Monsters/Monster_whimmzies_young_singer diamonds=800 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
+Monsters/Monster_whimmzies_young diamonds=200 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
+
+Monsters/Monster_banjaw_clavi diamonds=125 water@fire@bone 43200 25 coins=1@72@coins=260 Magical banjaw,banjaw 4 0
+Monsters/Monster_clackula_clavi diamonds=150 bone 14400 2 coins=1@120@coins=90 Magical clackula,clackula 6 0
+Monsters/Monster_ziggurab_clavi diamonds=300 earth@cold@fire 43200 25 coins=1@72@coins=260 Natural ziggurab,ziggurab 4 0
 
 Monsters/Monster_gobstomper_rare diamonds=350 earth-o@candy 32400 16 coins=7@60@coins=481 Lost gobstomper_rare,gobstomper_rare 0 0
 Monsters/Monster_knife_rare diamonds=800 mythical-o 65108 35 coins=10@120@coins=120 Mythical knife_rare,knife_rare 0 0
