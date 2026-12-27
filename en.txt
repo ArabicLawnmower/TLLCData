@@ -266,8 +266,14 @@ Monsters/Monster_gobstomper_rare=Rare Gobstomper
 Monsters/Monster_gobstomper_rare_bio=NRAHHH! Says the Rare Gobstomper. Maw has pissed him so much, that he has even turned purple, which makes other monsters afraid of him. Wonderful.
 Monsters/Monster_keytrus_rare=Rare Keytrus
 Monsters/Monster_keytrus_rare_bio=The Rare Keytrus is a wonderful creature of them all..via the power of the Limes, they have successfully converted themselves to Lime'oxotic! ...Who am I kidding, they've just painted themselves green.
-str_island_composer=Composer Island
+str_island_temmie=Temmie 
+str_island_composer=Tunesmith Island
 str_island_temmie=Temmie Village
+str_island_Credits=Credits
+str_island_lullaby=Serene Cradle
+str_island_City_flipside=Flipside
+str_island_bells=Carol of the Bells
+str_island_Storm=Restless Storm
 Monsters/composer/Monster_potbelly_composer=Potbelly
 Monsters/composer/Monster_potbelly_composer_bio=Potbelly bio
 Monsters/composer/Monster_toejammer_composer=Toe Jammer
@@ -638,6 +644,27 @@ Monsters/Special/Monster_melochness_bio=Born from the Enchanted Ponds in the Dee
 Monsters/Monster_reedling_young_singer=<ref>Monsters/Monster_reedling_young
 Monsters/Monster_reedling_young_singer_bio=<ref>Monsters/Monster_reedling_young_bio
 
+Monsters/Monster_strombonin=Strombonin
+Monsters/Monster_strombonin_bio=Strombonin bio
+
+Monsters/Monster_terraurus=Terraurus
+Monsters/Monster_terraurus_bio=Terraurus bio
+
+Monsters/Monster_cantorell_young=Young Cantorell
+Monsters/Monster_cantorell_young_bio=Young Cantorell bio
+
+Monsters/Monster_cantorell=Cantorell
+Monsters/Monster_cantorell_bio=Cantorell bio
+
+Monsters/Monster_whimmzies_young=Young Wimmzies
+Monsters/Monster_whimmzies_young_bio=Young Wimmzies bio
+
+Monsters/Monster_whimmzies_young_singer=<ref>Monsters/Monster_whimmzies_young
+Monsters/Monster_whimmzies_young_singer_bio=<ref>Monsters/Monster_whimmzies_young_bio
+
+Monsters/Monster_gob=Gob
+Monsters/Monster_gob_bio=Gob bio
+
 Monsters/Knott_1=Knottshurr Tree
 Monsters/Knott_1_bio=This creature, despite not looking sylvan, is an ent. It's the next point in evolution of the Surr trees, conifers found across the island. Its bark is almost pertified and impenetrable by most of the vermins and predators. Yet a particular species of "Plantcarver nymph" have developed strong teeth that can gnaw away the stone bark and settle inside of the everblue. The tree's bark is extremely resonant from the inside. Allowing nymths to sing while inside and resonate a deep-throated, ear-piercing sound. The holes carved away by the nymphs resemble a face to scare away unwanted guests and attend on the yearly spooktackle decoration contest.
 Monsters/Knott_2=Bay
@@ -694,6 +721,9 @@ Monsters/Monster_handmond_new_bio=Handmond bio goon priorities I said, what are 
 
 Monsters/Monster_sah=Sah
 Monsters/Monster_sah_bio=Would you look at that, it's Sah--- elder Sah, probably. No one knows where this weird-looking parent of our beloved Sah comes from. Some "Clavi" monster made sure to banish this relative from the original Terra of Organs.
+
+Monsters/Monster_sah_new=SauHyre
+Monsters/Monster_sah_new_bio=Sah Demands A Banana Split
 
 Monsters/Monster_whimstlop=Whimstlop
 Monsters/Monster_whimstlop_bio=The inner machinations of the Whimstlop are an enigma. What's seen on the outside of this passive monster is merely a suit of armor, with its "helmet" portion enlarged by the wielding of discarded armor from its youth. Its organic aspects lie beneath its metallic sheathing, with the only visible parts being a singular eye (it lost the other one) and two twig-like legs (surprisingly strong given the burden of lifting its armor). Depending on its environment, a Whimstlop can don an armor of a different material to fit its current needs. Sometimes they work as part-time leafblowers, expelling much of the dirt and grime its other monster pals bring in.
@@ -1588,6 +1618,9 @@ Monsters/Monster_likho_dream_bio=Dirt Deceit Dust Donut Digest
 
 Monsters/Monster_stogg_dream=STogG?
 Monsters/Monster_stogg_dream_bio=Distort Divergent Droplet Disrupt Deceit
+
+Monsters/Monster_salasine_dream=SAlaSIne?
+Monsters/Monster_salasine_dream_bio=Distort Divergent Droplet Disrupt Deceit
 
 Monsters/Monster_quibble_dream=QuIbBLe?
 Monsters/Monster_quibble_dream_bio=Defect Disconnect Deadbeat Dot Drumbeat
