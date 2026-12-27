@@ -128,6 +128,11 @@ Monsters/Monster_hyehehe_young diamonds=630 mythical 28800 30 coins=2@60@coins=1
 Monsters/Monster_clamble_young diamonds=300 earth@plant@cold 43200 25 coins=1@72@coins=260 Natural clamble,clamble_young 4 0
 Monsters/Monster_boskus_young diamonds=200 cold@fire 14400 2 coins=1@120@coins=90 Natural boskus,boskus_young 6 0
 Monsters/Monster_shrubb_young diamonds=150 plant@earth 28800 3 coins=1@80@coins=100 Natural shrubb_young,shrubb_young 4 0
+Monsters/Monster_whimmzies_young_singer diamonds=800 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
+Monsters/Monster_whimmzies_young diamonds=200 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
+Monsters/Monster_cantorell_young diamonds=750 earth@cold@faerie 36000 50 coins=1@72@coins=300 Magical cantorell,cantorell_young 6 0
+
+Monsters/Monster_cantorell diamonds=750 earth@cold@faerie 36000 50 coins=1@72@coins=300 Magical cantorell,cantorell 6 0
 
 Monsters/Monster_deedge_young diamonds=1000 plant@cold@air@water 100800 10 coins=10@60@coins=400 Natural deedge,deedge_young 4 0
 
@@ -580,8 +585,6 @@ Monsters/Monster_moldbell Vortex=1 mythical 72000 30 coins=2@80@coins=260 encase
 
 Monsters/Monster_sah_new diamonds=240 organ@mech 28800 15 coins=1@80@coins=90 Lost sah,sah 4 0
 Monsters/Monster_strombonin diamonds=500 mythical 65108 35 coins=10@120@coins=120 Mythical strombonin,strombonin 0 0
-Monsters/Monster_whimmzies_young_singer diamonds=800 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
-Monsters/Monster_whimmzies_young diamonds=200 fire@faerie 43200 25 coins=1@72@coins=260 Magical whimmzies,whimmzies_young 4 0
 
 Monsters/Monster_banjaw_clavi diamonds=125 water@fire@bone 43200 25 coins=1@72@coins=260 Magical banjaw,banjaw 4 0
 Monsters/Monster_clackula_clavi diamonds=150 bone 14400 2 coins=1@120@coins=90 Magical clackula,clackula 6 0
