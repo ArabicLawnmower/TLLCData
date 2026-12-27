@@ -95,6 +95,7 @@ Monsters/Monster_light
 Monsters/Monster_psychic
 Monsters/Monster_faerie
 Monsters/Monster_bone
+Monsters/Monster_terraurus
 ;
 Knottshurr:
 Monsters/Knott_1
@@ -170,6 +171,7 @@ Monsters/Monster_reebro
 Monsters/Monster_wheezel
 Monsters/Monster_knurv
 Monsters/Monster_blipsqueak
+Monsters/Monster_sah_new
 Monsters/Monster_bogle
 Monsters/Monster_olga
 ;
@@ -209,7 +211,11 @@ TI:
 Monsters/Monster_reedling_young_singer
 Monsters/Monster_quibble
 Monsters/Monster_oaktopus
+Monsters/Monster_clackula
+Monsters/Monster_whimmzies_young_singer
+Monsters/Monster_bowgart
 Monsters/Monster_loodvigg
+Monsters/Monster_strombonin
 Monsters/Monster_spurrit
 Monsters/Monster_quibble_rare
 ;
