@@ -1809,6 +1809,8 @@ structures:
 Structures/Structure_breeding_undof
 Structures/Structure_mine
 Structures/Structure_timemachine
+Structures/structure_breeding_undof
+Structures/structure_castle_undof6
 -
 deco_paths:
 EM_path1
