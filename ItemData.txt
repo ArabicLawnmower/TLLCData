@@ -49,7 +49,7 @@ BloodCell_red 33 flying BloodCells
 BloodCell_white 33 flying BloodCells
 Virus 10 flying
 ;
-Island_Desert: 30 88
+Island_Desert: 40 88
 Fabric 60 ground
 Jewel 33 ground
 Goldegg 4 ground
