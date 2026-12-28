@@ -937,6 +937,12 @@ Monsters/Monster_brasscuit_rare
 Monsters/Monster_koodahcane_rare
 Monsters/Monster_claramel_rare
 -
+monster_rares_old:
+Monsters/Monster_knife_rare_old
+Monsters/Monster_sprinklate_rare_old
+Monsters/Monster_keytrus_rare_old
+Monsters/Monster_gobstomper_rare_old
+-
 decorations:
 Decoration/Decoration_test
 Decoration/Decoration_test1
@@ -1280,10 +1286,10 @@ Structures/Structure_crafter
 Structures/Structure_bakery
 -
 deco_paths:
-Decorations/Decoration_Path_gm1
-Decorations/Decoration_Path_gm2
-Decorations/Decoration_Path_gm3
-Decorations/Decoration_Path_gm4
+Decoration_Path_gm1
+Decoration_Path_gm2
+Decoration_Path_gm3
+Decoration_Path_gm4
 -
 deco_trees:
 Decoration/Decoration_test
