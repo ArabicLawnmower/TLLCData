@@ -24,6 +24,18 @@ Structures/Structure_disharmonizer_bio=Another of the Colossal Zarroë's ingenio
 Monsters/Monster_gaddzooks=Gaddzooks
 Monsters/Monster_gaddzooks_bio=The instability present in all Triple-Element Ethereals is no better represented than in the Gaddzooks. Every snap of their jaws and tap of their feet threatens to shatter its very form, and yet this Monster is able to keep it together and perform. An outlier in the Monster World as far as double-headedness goes, both of the Gaddzook brainstems get along famously and are always totally in sync with one another (we suppose you'd have to be in order to attain that level of percussive prowess). This cheerfulness and amicability extends to friendships with its fellow Ethereals as well, particularly the closely-related Yooreek.
 
+#OLD RARES#
+
+Monsters/Monster_knife_rare_old=Old Rare Banchi
+Monsters/Monster_knife_rare_old_bio=Old Rare Banchi Bio
+Monsters/Monster_gobstomper_rare_old=Old Rare Gobstomper
+Monsters/Monster_gobstomper_rare_old_bio=Old Rare Gobstomper Bio
+Monsters/Monster_keytrus_rare_old=Old Rare Keytrus
+Monsters/Monster_keytrus_rare_old_bio=Old Rare Keytrus Bio
+Monsters/Monster_sprinklate_rare_old=Old Rare Sprinklate
+Monsters/Monster_sprinklate_rare_old_bio=Old Rare Sprinklate Bio
+
+
 
 #SHAPESHIFTERS#
 str_class_Shifter=Shapeshifter
