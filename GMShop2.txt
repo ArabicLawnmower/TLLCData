@@ -30,6 +30,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_bass
