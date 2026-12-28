@@ -1124,6 +1124,11 @@ Decoration/Obstacle_placable_Knott_10_bio=Azu help idk what to write!
 Decoration/Dog=Dog
 Decoration/Dog_bio=Ah, the Dog. A beautiful little creature that has been adopted by the monsterkind... They call it "time traveller". This peculiar being once could call the Gamma Water Island it's home, but given how harsh that ambient is, it had to move away. Luckily, Dog did not get lost- Handmond and Sakurra found it and took it to sing with them in the Terra Of Organs. Who knows where else this little troublemaker will go? Dog goD.
 
+Decoration/cat=Cat
+Decoration/cat_bio=Cat taC
+Decoration/dawg=Dawg
+Decoration/dawg_bio=Dawg gwaD
+
 Decoration/Peter=Peter
 Decoration/Peter_bio=Peter Griffin, man from the human world... he found his way into the monster world, after messing around with the president. He's found a Family in terra of organs... even though he's just a Guy.
 
