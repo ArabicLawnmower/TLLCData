@@ -39,7 +39,10 @@ Structures/Structure_crafter
 Structures/Structure_bakery
 -
 deco_paths:
-EM_path1
+Path_gm1
+Path_gm2
+Path_gm3
+Path_gm4
 -
 deco_trees:
 Decoration/Decoration_test
