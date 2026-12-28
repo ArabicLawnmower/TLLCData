@@ -39,10 +39,10 @@ Structures/Structure_crafter
 Structures/Structure_bakery
 -
 deco_paths:
-Path_gm1
-Path_gm2
-Path_gm3
-Path_gm4
+GammaTile1
+GammaTile2
+GammaTile3
+GammaTile4
 -
 deco_trees:
 Decoration/Decoration_test
