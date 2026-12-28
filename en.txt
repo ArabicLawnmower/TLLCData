@@ -375,6 +375,11 @@ Decoration/Decoration_sign_water_bio=<ref>SignBio
 Decoration/Decoration_sign_empty_bio=<ref>SignBio
 Decoration/Decoration_sign_bone_bio=<ref>SignBio
 
+Decoration/Decoration_toozie=Toozie Paail
+Decoration/Decoration_toozie_bio=Toozie Baail Pio
+Decoration/Decoration_fotie=Fotie Raook
+Decoration/Decoration_fotie_bio=Fotie Raook bio
+
 Monsters/Monster_tannout_undof=Tannout
 Monsters/Monster_tannout_undof_bio=Tannout bio
 Monsters/Monster_tannout_rare_undof=Rare Tannout
