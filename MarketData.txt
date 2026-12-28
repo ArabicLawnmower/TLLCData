@@ -937,7 +937,7 @@ Monsters/Monster_brasscuit_rare
 Monsters/Monster_koodahcane_rare
 Monsters/Monster_claramel_rare
 -
-monster_rares_old:
+monsters_rares_old:
 Monsters/Monster_knife_rare_old
 Monsters/Monster_sprinklate_rare_old
 Monsters/Monster_keytrus_rare_old
