@@ -64,6 +64,8 @@ Decoration/Obstacle_placable_EM_5
 Decoration/Obstacle_placable_EM_6
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -240,6 +242,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_masher
@@ -344,6 +348,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 deco_obstacles:
 Decoration/Obstacle_placable_Knott_1
@@ -477,6 +483,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -574,6 +582,8 @@ structures:
 Structures/Structure_mine
 Structures/Structure_timemachine
 Structures/Structure_breeding
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 deco_paths:
 ;
@@ -600,6 +610,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -690,6 +702,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -780,6 +794,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -944,6 +960,8 @@ Decoration/Obstacle_placable_Candy_4
 Decoration/Obstacle_placable_Candy_5
 Decoration/Obstacle_placable_Candy_6
 Decoration/Decoration_gbluff
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1059,6 +1077,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1144,6 +1164,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1247,6 +1269,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_bass
@@ -1335,6 +1359,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1423,6 +1449,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1521,6 +1549,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_bass
@@ -1556,6 +1586,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1634,6 +1666,8 @@ Decoration/Decoration_test11
 Decoration/Decoration_test12
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_crafter
@@ -1715,6 +1749,8 @@ Decoration/Obstacle_placable_EM_5
 Decoration/Obstacle_placable_EM_6
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_disharmonizer
@@ -1807,6 +1843,8 @@ Decoration/Obstacle_placable_EM_5
 Decoration/Obstacle_placable_EM_6
 Decoration/Decoration_knott
 Decoration/Decoration_mors
+Decoration/Decoration_toozie
+Decoration/Decoration_fotie
 -
 structures:
 Structures/Structure_breeding_undof
