@@ -290,6 +290,7 @@ str_island_lullaby=Serene Cradle
 str_island_City_flipside=Flipside
 str_island_bells=Carol of the Bells
 str_island_Storm=Restless Storm
+str_island_FORBIDDEN_bio=FORBIDDEN is an island created in the far future. When Hyddrid took over the monster world, destroying everything, the ruins slowly became worse each day, until Hyddrid died too. When every single Colossal and Island was destroyed, the whole monster world was gone, and the Monster "Matrix" destroyed itself, bringin several monsters that are more resilient deep inside the code, where the FORBIDDEN island lives
 Monsters/composer/Monster_potbelly_composer=Potbelly
 Monsters/composer/Monster_potbelly_composer_bio=Potbelly bio
 Monsters/composer/Monster_toejammer_composer=Toe Jammer
