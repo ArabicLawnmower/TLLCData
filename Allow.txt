@@ -1,31 +1,15 @@
 # accounts that are allowed in WICHB
+# first name, then @, then ID (in order)
 
 clavignat
-
 @clavignat
-
 CCHYMMSJWDUDKLWPSVVMSRRCV
-
-
-
 acool254
-
 @acool254
-
 BEYIGSECEBREGVIYQKWKHMaJZDHK
-
-
-
 lolbad0154_26687
-
 @lolbad0154_26687
-
 BMJHUeFXegaDPaZZYNQWMTAYYLKaLBJBF
-
-
-
 techn9ne618
-
 @techn9ne618
-
 NTILURBCFJFNFEFOJSUCOJJR
