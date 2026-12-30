@@ -350,6 +350,7 @@ Decoration/Decoration_knott
 Decoration/Decoration_mors
 -
 structures:
+Structures/Structure_bass
 Structures/Structure_masher
 Structures/Structure_mine
 Structures/Structure_breeding_city
