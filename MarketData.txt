@@ -308,7 +308,7 @@ Decoration/Decoration_sign_supercelestial
 Decoration/Decoration_sign_water
 ;
 CityFlipside
-monsters_celestials:
+monsters:
 Monsters/Monster_plixie
 Monsters/Monster_scaratar
 Monsters/Monster_torrt
