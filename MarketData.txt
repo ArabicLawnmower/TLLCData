@@ -29,6 +29,9 @@ monster_secret:
 Monsters/Monster_percFrog
 Monsters/Special/Monster_melochness
 -
+monsters_other:
+Structures/Structure_bass
+-
 monster_rares:
 Monsters/Monster_potbelly_rare
 Monsters/Monster_toejammer_rare
@@ -520,11 +523,13 @@ Monsters/Monster_blipsqueak
 Monsters/Monster_sah_new Vortex=5
 Monsters/Monster_bogle
 Monsters/Monster_olga
-Decoration/Dog
-Decoration/Peter
 -
 monster_rares:
 Monsters/Monster_oaktopus_rare
+-
+monsters_other:
+Decoration/Dog
+Decoration/Peter
 -
 decorations:
 Decoration/Dog
@@ -1320,6 +1325,9 @@ Monsters/Monster_quibbleGM
 Monsters/Monster_kryst
 Monsters/Monster_tabicrab
 -
+monsters_other:
+Structures/Structure_bass
+-
 decorations:
 Decoration/Decoration_test
 Decoration/Decoration_test1
@@ -1594,6 +1602,10 @@ Monsters/Monster_dipster_5
 Monsters/Monster_dipster_6
 Monsters/Monster_dipster_7
 Decoration/Dog
+-
+monsters_other:
+Decoration/Dog
+Structures/Structure_bass
 -
 decorations:
 Decoration/Dog
