@@ -110,8 +110,9 @@ Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond_ne
 Monsters/Monster_maxillaphone=Monsters/Monster_denchuhs+Monsters/Monster_handmond 40
 Monsters/Monster_maxillaphone=Monsters/Monster_denchuhs+Monsters/Monster_handmond_new 40
 Monsters/Monster_schmoochle=Monsters/Monster_ziggurab+Monsters/Monster_cybop 20
-Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond 30
-Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond_new 30
+Monsters/Monster_incisaur=Monsters/Monster_boskus+Monsters/Monster_oaktopus 30
+Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond 25
+Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond_new 25
 ;
 TonOrganon:
 Monsters/Monster_handmond 85
@@ -129,6 +130,8 @@ Monsters/Monster_rozele=Monsters/Monster_olga+Monsters/Monster_cybop 40
 Monsters/Monster_maxillaphone=Monsters/Monster_denchuhs+Monsters/Monster_handmond 40
 Monsters/Monster_maxillaphone=Monsters/Monster_denchuhs+Monsters/Monster_handmond_new 40
 Monsters/Monster_sah=Monsters/Monster_olga+Monsters/Monster_boskus 40
+Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond 25
+Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond_new 25
 
 ;
 Candy:
