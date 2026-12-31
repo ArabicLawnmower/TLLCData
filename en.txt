@@ -1286,7 +1286,7 @@ str_island_EM_bio=Lurking in the depths of the "Evergreen woods", the evergrowin
 str_island_Organs=Terra of Organs
 str_island_Organs_bio=Ah, To Terra ton Organon, beautiful place, overprotective but charming. Someone might say it's gross... AND I TOTALLY AGREE WITH IT WHAT THE HELL IS THA- *TV Static* No one has ever survived here. Only the sturdiest and the most adamant Monsters can stay. Like Handmond, it's "Dyed-In-The-Wool"... it even lost it's skin while living here and still survived. Heck! It's even happier than before! And it wants to show you something.
 str_island_TonOrganon=Ton Organon
-str_island_TonOrganon_bio=The apocalypse has taken us all... After our organs have been harvested, we survive in the ruins of the corpses, trying to make our memories worth remembering. Our precious vocalists' chords, now dismembered, have been replaced by vocal synthesizers, such as our Plixie chose to have strings. Cybop had it better- being already a creature of recycled parts, it managed to keep similiar resemblances to it's past voice.
+str_island_TonOrganon_bio=The apocalypse has taken us all... After our organs have been harvested, we survive in the ruins of the corpses, trying to make our memories worth remembering. Our precious vocalists' chords, now dismembered, have been replaced by vocal synthesizers, such as our Plixie chose to have strings. Cybop had it better- being already a creature of recycled parts, it managed to keep similiar resemblances to it's past voice. While Hyddrid was taking the monster world, all colossals died, including Terra of Organs. Ton Organon is the aftermath, where us monsters stay in what's left of our home's corpse.
 str_island_Knottshurr=Knottshurr Island
 str_island_Knottshurr_bio=Knottshurr Island bio
 
