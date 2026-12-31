@@ -97,6 +97,9 @@ Monsters/Monster_schmoochle 4
 Monsters/Monster_theremind 60
 Monsters/Monster_clamble 50
 Monsters/Monster_olga 50
+Monsters/Monster_ziggurab 50
+Monsters/Monster_handmond_new 85
+Monsters/Monster_gloptic
 
 Monsters/Monster_whimstlop=Monsters/Monster_handmond+Monsters/Monster_cybop 40
 Monsters/Monster_whimstlop=Monsters/Monster_handmond_new+Monsters/Monster_cybop 40
@@ -107,6 +110,8 @@ Monsters/Monster_rozele=Monsters/Monster_schmoochle+Monsters/Monster_handmond_ne
 Monsters/Monster_maxillaphone=Monsters/Monster_denchuhs+Monsters/Monster_handmond 40
 Monsters/Monster_maxillaphone=Monsters/Monster_denchuhs+Monsters/Monster_handmond_new 40
 Monsters/Monster_schmoochle=Monsters/Monster_ziggurab+Monsters/Monster_cybop 20
+Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond 30
+Monsters/Monster_synthfly=Monsters/Monster_gloptic+Monsters/Monster_handmond_new 30
 ;
 TonOrganon:
 Monsters/Monster_handmond 85
