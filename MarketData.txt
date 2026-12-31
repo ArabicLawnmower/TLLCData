@@ -1499,7 +1499,10 @@ Decoration/Decoration_sign_water
 ;
 Noches
 monsters:
+Monsters/Monster_tweedle
 Monsters/Monster_furcorn
+Monsters/Monster_bowgart
+Monsters/Monster_spunge
 Monsters/Monster_ffydill
 structures:
 Structures/Structure_crafter
