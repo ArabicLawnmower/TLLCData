@@ -99,7 +99,7 @@ Monsters/Monster_clamble 50
 Monsters/Monster_olga 50
 Monsters/Monster_ziggurab 50
 Monsters/Monster_handmond_new 85
-Monsters/Monster_gloptic
+Monsters/Monster_gloptic 30
 
 Monsters/Monster_whimstlop=Monsters/Monster_handmond+Monsters/Monster_cybop 40
 Monsters/Monster_whimstlop=Monsters/Monster_handmond_new+Monsters/Monster_cybop 40
@@ -121,6 +121,7 @@ Monsters/Monster_boskus 60
 Monsters/Monster_cybop 60
 Monsters/Monster_clamble 50
 Monsters/Monster_olga 50
+Monsters/Monster_gloptic 30
 
 Monsters/Monster_whimstlop=Monsters/Monster_handmond+Monsters/Monster_cybop 40
 Monsters/Monster_whimstlop=Monsters/Monster_handmond_new+Monsters/Monster_cybop 40
