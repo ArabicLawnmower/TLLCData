@@ -1,38 +1,14 @@
 # accounts that are allowed in WICHB
 # first name, then @, then ID (in order)
 
-clavignat
-@clavignat
-CCHYMMSJWDUDKLWPSVVMSRRCV
-acool254
-@acool254
-BEYIGSECEBREGVIYQKWKHMaJZDHK
-lolbad0154_26687
-@lolbad0154_26687
-BMJHUeFXegaDPaZZYNQWMTAYYLKaLBJBF
-techn9ne618
-@techn9ne618
-NTILURBCFJFNFEFOJSUCOJJR
-santi047065
-@santi047065
-NRRUMaBYDLXWLHMINTNNODHZGNF
-niko20260430
-@niko20260430
-ENTDXFCJQGKKVSPTNVVNRIOQ
-nathan121516._36437
-@nathan121516._36437
-QQOTDHGCZWPWQYIMKAHWVDFGKNJ
-karabasina0081
-@karabasina0081
-NNXGWEGIGaLdRYCcZOJHPEDAUWJbLH
-nirvanafan0999
-@nirvanafan0999
-ilCTMOhkUYMDPMBGTWPJFKcFKhJMCPedTCIZLaZ
-tllpsfan
-@tllpsfan
-tllpscelltosingularityfan
-@tllpscelltosingularityfan
-LTJUHCLCQTKKNPAEJFHID
-cahootxawesome
-@cahootxawesome
-BKLIPVUCIULVKUCMVBXQOZCAPYX
+clavignat devices=2
+acool254 devices=2
+lolbad0154_26687 devices=2
+techn9ne618 devices=2
+santi047065 devices=2
+niko20260430 devices=2
+nathan121516._36437 devices=2
+karabasina0081 devices=2
+nirvanafan0999 devices=2
+tllpsfan devices=2
+cahootxawesome devices=2
