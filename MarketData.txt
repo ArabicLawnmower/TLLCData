@@ -348,8 +348,6 @@ Decoration/Decoration_test9
 Decoration/Decoration_test10
 Decoration/Decoration_test11
 Decoration/Decoration_test12
-Decoration/Decoration_knott
-Decoration/Decoration_mors
 -
 structures:
 Structures/Structure_bass
