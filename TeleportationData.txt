@@ -81,6 +81,8 @@ Monsters/Monster_gloptic_young=Monsters/Monster_gloptic 7
 Monsters/Monster_scaratar=Monsters/Monster_scaratar 1
 Monsters/Monster_flootfly_young=Monsters/Monster_flootfly 7
 Monsters/Monster_rootitoot_young=Monsters/Monster_rootitoot 7
+Monsters/Monster_reedling_young=Monsters/Monster_reedling 7
+Monsters/Monster_drummidary_young=Monsters/Monster_drummidary 7
 Monsters/Monster_rootitoot= 0
 Monsters/Monster_flootfly= 0
 Monsters/Monster_spurrit_desert= 0
@@ -208,6 +210,14 @@ Monsters/Monster_toejammer= 0
 Monsters/Monster_schmoochle= 0
 Monsters/Monster_mammott= 0
 Monsters/Monster_spunge= 0
+;
+MG 8600 4
+Monsters/Monster_krillby_young=Monsters/Monster_krillby_dof 4
+Monsters/Monster_shellbeat_young=Monsters/Monster_shellbeat 4
+Monsters/Monster_potbelly_young=Monsters/Monster_potbelly 4
+Monsters/Monster_maw_young=Monsters/Monster_maw 4
+Monsters/Monster_toejammer_young=Monsters/Monster_toejammer 4
+Monsters/Monster_mammott_young=Monsters/Monster_mammott 4
 ;
 NV 97511 30
 Monsters/Monster_potbelly_young=Monsters/Monster_potbelly 20
